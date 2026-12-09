@@ -1308,8 +1308,8 @@ BODIES = {"": body_home, "services": body_services, "education": body_education,
 for _s in ("marketing-management", "digital-growth", "business-tracking"):
     BODIES[_s] = (lambda s: lambda lang: body_direction(lang, s))(_s)
 
-# Google Tag Manager (контейнер GTM-NX9R8LJL): стандартный код Google — в <head> и сразу после <body>
-GTM_ID = "GTM-NX9R8LJL"
+# Google Tag Manager (контейнер GTM-K3LFMCP2): стандартный код Google — в <head> и сразу после <body>
+GTM_ID = "GTM-K3LFMCP2"
 GTM_HEAD = ("<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});"
             "var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;"
             "j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);"

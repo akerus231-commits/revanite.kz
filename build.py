@@ -849,8 +849,8 @@ def body_teaching(lang):
 
 BODIES = {"": body_home, "about": body_about, "services": body_services, "cases": body_cases, "teaching": body_teaching, "contact": body_contact}
 
-# Google Tag Manager (контейнер GTM-NX9R8LJL): стандартный код Google — в <head> и сразу после <body>
-GTM_ID = "GTM-NX9R8LJL"
+# Google Tag Manager (контейнер GTM-K3LFMCP2): стандартный код Google — в <head> и сразу после <body>
+GTM_ID = "GTM-K3LFMCP2"
 GTM_HEAD = ("<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});"
             "var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;"
             "j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);"
