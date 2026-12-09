@@ -849,6 +849,15 @@ def body_teaching(lang):
 
 BODIES = {"": body_home, "about": body_about, "services": body_services, "cases": body_cases, "teaching": body_teaching, "contact": body_contact}
 
+# Google Tag Manager (контейнер GTM-NX9R8LJL): стандартный код Google — в <head> и сразу после <body>
+GTM_ID = "GTM-NX9R8LJL"
+GTM_HEAD = ("<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});"
+            "var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;"
+            "j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);"
+            "})(window,document,'script','dataLayer','" + GTM_ID + "');</script>")
+GTM_BODY = ('<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=' + GTM_ID +
+            '" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>')
+
 def render(lang, slug):
     t = T[lang]
     title, desc = META[lang][slug]
@@ -863,6 +872,7 @@ def render(lang, slug):
 <html lang="{lang}">
 <head>
 <meta charset="utf-8">
+{GTM_HEAD}
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
@@ -892,6 +902,7 @@ def render(lang, slug):
 </script>
 </head>
 <body>
+{GTM_BODY}
 <header><div class="wrap bar">
 <a class="brand" href="{path(lang,"")}">{LOGO}<span>Revanite</span></a>
 <nav aria-label="{"Основное меню" if lang=="ru" else "Main menu"}">{nav}</nav><details class="mnav"><summary>{"Меню" if lang=="ru" else "Menu"}</summary><div class="mnav-list">{nav}</div></details><a class="lang" href="{path(other,slug)}" hreflang="{other}" lang="{other}" title="{t["switch"][1]}">{t["switch"][0]}</a>
