@@ -171,7 +171,7 @@ T = {
   "name": "Руслан Хасанов",
   "role": "Консультант по росту бизнеса · трекер стартапов · преподаватель · эксперт НСК",
   "about": [
-   "Я консультант по росту бизнеса из Алматы и основатель студии стратегического роста Revanite. Карьеру строил в корпоративном секторе: был CMO фискальной платформы re:Kassa, руководил digital-маркетингом в Home Credit Bank, занимал позицию директора по продукту в Halyk Insurance, отвечал за маркетинг сегмента малого бизнеса в Alfa Bank, участвовал в запуске онлайн-магазина Samsung Kazakhstan.",
+   "Я консультант по росту бизнеса из Алматы и основатель студии стратегического роста Revanite. Карьеру строил в корпоративном секторе: был CMO фискальной платформы re:Kassa, руководил digital-маркетингом в Home Credit Bank, занимал позицию директора по продукту в Halyk Insurance, был тимлидом маркетинга сегмента малого бизнеса в Alfa Bank, участвовал в запуске онлайн-магазина Samsung Kazakhstan.",
    "Сегодня работаю независимо. Как трекер сопровождаю стартапы в Astana Hub, Almaty Hub, Terricon Valley, NURIS и IT Park. Через Revanite веду проекты для компаний Казахстана и Кыргызстана — от стратегии и продаж до маркетинга, CRM и автоматизации процессов. Преподаю digital-маркетинг и веб-аналитику в AlmaU, руковожу направлением «Диджитал» в Qamalladin University. Также эксперт Национальной системы квалификаций Республики Казахстан (НСК).",
    "Мой подход: сначала определить, где бизнес теряет рост и деньги, и только затем инвестировать. Стратегию, продажи, маркетинг и процессы рассматриваю как единую систему, результат которой измеряется выручкой и окупаемостью.",
   ],
@@ -184,7 +184,7 @@ T = {
   "summary": ("Руслан Хасанов — консультант по росту бизнеса из Алматы (Казахстан), основатель студии стратегического роста Revanite. "
               "Находит ограничения роста в стратегии, продажах, маркетинге, процессах и экономике бизнеса и выстраивает систему роста: "
               "от воронки продаж и рекламы до CRM, сквозной аналитики и автоматизации. Был CMO фискальной платформы re:Kassa, "
-              "руководил digital-маркетингом в Home Credit Bank, был директором по продукту в Halyk Insurance, отвечал за маркетинг "
+              "руководил digital-маркетингом в Home Credit Bank, был директором по продукту в Halyk Insurance, был тимлидом маркетинга "
               "сегмента малого бизнеса в Alfa Bank. Трекер стартапов в Astana Hub, Almaty Hub, Terricon Valley, NURIS и IT Park, "
               "преподаёт digital-маркетинг в AlmaU и руководит направлением «Диджитал» в Qamalladin University. Эксперт Национальной системы квалификаций Республики Казахстан (НСК)."),
   "org_desc": "Revanite — студия стратегического роста Руслана Хасанова: диагностика бизнеса, трекинг и консалтинг (Revanite Tracking), продажи, маркетинг и автоматизация под ключ (Revanite Studio) для компаний Казахстана, Кыргызстана и СНГ.",
@@ -193,7 +193,7 @@ T = {
   "name": "Ruslan Khasanov",
   "role": "Business growth consultant · startup tracker · lecturer · National Qualifications System expert",
   "about": [
-   "I am a business growth consultant based in Almaty and the founder of Revanite, a strategic growth studio. My background is in the corporate sector: CMO at the fiscal technology platform re:Kassa, Head of Digital Marketing at Home Credit Bank, Director of Product at Halyk Insurance, head of SME marketing at Alfa Bank, and part of the team that launched Samsung Kazakhstan's online store.",
+   "I am a business growth consultant based in Almaty and the founder of Revanite, a strategic growth studio. My background is in the corporate sector: CMO at the fiscal technology platform re:Kassa, Head of Digital Marketing at Home Credit Bank, Director of Product at Halyk Insurance, marketing team lead for the SME segment at Alfa Bank, and part of the team that launched Samsung Kazakhstan's online store.",
    "Today I work independently. As a tracker, I support startups at Astana Hub, Almaty Hub, Terricon Valley, NURIS and IT Park. Through Revanite I run projects for companies in Kazakhstan and Kyrgyzstan — from strategy and sales to marketing, CRM and process automation. I teach digital marketing and web analytics at AlmaU and lead the Digital program at Qamalladin University. I am also an expert of the National Qualifications System of the Republic of Kazakhstan.",
    "My approach: first identify where the business is losing growth and money, then invest. I treat strategy, sales, marketing and operations as one system, measured by revenue and payback.",
   ],
@@ -206,7 +206,7 @@ T = {
   "summary": ("Ruslan Khasanov is a business growth consultant based in Almaty, Kazakhstan, and the founder of Revanite, a strategic growth studio. "
               "He identifies the constraints on growth across a company's strategy, sales, marketing, operations and unit economics and builds a growth system: "
               "from the sales funnel and advertising to CRM, end-to-end analytics and automation. He was CMO at the fiscal technology platform re:Kassa, "
-              "Head of Digital Marketing at Home Credit Bank, Director of Product at Halyk Insurance and head of SME marketing at Alfa Bank. "
+              "Head of Digital Marketing at Home Credit Bank, Director of Product at Halyk Insurance and marketing team lead for the SME segment at Alfa Bank. "
               "He tracks startups at Astana Hub, Almaty Hub, Terricon Valley, NURIS and IT Park, teaches digital marketing at AlmaU "
               "and leads the Digital program at Qamalladin University. Expert of the National Qualifications System of the Republic of Kazakhstan."),
   "org_desc": "Revanite is Ruslan Khasanov's strategic growth studio: business check-ups, tracking and advisory (Revanite Tracking), and done-for-you sales, marketing and automation (Revanite Studio) for companies in Kazakhstan, Kyrgyzstan and the CIS.",
@@ -252,8 +252,8 @@ EXPERIENCE = {
   ("re:Kassa", "CMO (до 2026)"),
   ("Halyk Insurance", "Директор по продукту"),
   ("Home Credit Bank", "Руководитель digital-маркетинга"),
-  ("Alfa Bank", "Руководитель маркетинга сегмента малого бизнеса"),
-  ("BI GROUP", "Менеджер маркетинговых проектов; впоследствии — клиент Revanite"),
+  ("Alfa Bank", "Тимлид маркетинга, сегмент малого бизнеса"),
+  ("BI GROUP", "Менеджер маркетинговых проектов"),
   ("Samsung Kazakhstan", "Запуск онлайн-магазина"),
  ],
  "en": [
@@ -264,8 +264,8 @@ EXPERIENCE = {
   ("re:Kassa", "CMO (until 2026)"),
   ("Halyk Insurance", "Director of Product"),
   ("Home Credit Bank", "Head of Digital Marketing"),
-  ("Alfa Bank", "Head of SME Segment Marketing"),
-  ("BI GROUP", "Marketing Project Manager; later a Revanite client"),
+  ("Alfa Bank", "Marketing Team Lead, SME segment"),
+  ("BI GROUP", "Marketing Project Manager"),
   ("Samsung Kazakhstan", "Online store launch"),
  ],
 }
