@@ -858,6 +858,9 @@ GTM_HEAD = ("<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':n
 GTM_BODY = ('<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=' + GTM_ID +
             '" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>')
 
+# картинка для превью ссылок: отдельная 1200×630, если положена в site_src/, иначе фото
+OG_IMAGE = BASE + "/og-image.jpg" if os.path.exists("site_src/og-image.jpg") else (PHOTO_URL if PHOTO else BASE + "/og-image.jpg")
+
 def render(lang, slug):
     t = T[lang]
     title, desc = META[lang][slug]
@@ -889,7 +892,7 @@ def render(lang, slug):
 <meta property="og:url" content="{url(lang,slug)}">
 <meta property="og:locale" content="{"ru_RU" if lang=="ru" else "en_US"}">
 <meta property="og:site_name" content="{t["name"]}">
-<meta property="og:image" content="{BASE}/og-image.jpg">
+<meta property="og:image" content="{OG_IMAGE}">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#0A0C10">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
