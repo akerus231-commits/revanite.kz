@@ -156,6 +156,13 @@ details summary::-webkit-details-marker{display:none}
 .mnav-list a{padding:12px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--muted);font-size:16px}
 .mnav-list a:first-child{border-top:0}
 .mnav-list a[aria-current]{color:var(--text)}
+.certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cert{display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--surface)}
+.cert img{display:block;width:100%;height:240px;object-fit:contain;background:#fff;border-radius:8px;margin-bottom:8px}
+.cert .tag{color:var(--accent);font-size:13px}
+.cert h3{font-size:19px;margin:0}
+.cert .org{color:var(--text);font-size:15px}
+.cert p{color:var(--muted);font-size:15px}
 .award{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:32px;align-items:center}
 .award img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 .award .tag{color:var(--accent);font-size:13px;display:block;margin-bottom:8px}
@@ -164,6 +171,7 @@ details summary::-webkit-details-marker{display:none}
 .award-link a{color:var(--accent);text-decoration:none;font-weight:600;font-size:15px}
 @media (max-width:760px){
  .award{grid-template-columns:1fr;gap:20px}
+ .certs{grid-template-columns:1fr}
  body{font-size:16px}
  .bar{gap:8px}.brand span{display:none}
  nav{display:none}
@@ -252,6 +260,28 @@ details summary::-webkit-details-marker{display:none}
    ],
    "award": [
     "Ministry of Artificial Intelligence and Digital Development of the Republic of Kazakhstan: Letter of gratitude for contributing to the organization of the AI MONTH events held as part of the Year of Digitalization and Artificial Intelligence (2026)"
+   ],
+   "hasCredential": [
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "IT Project Trackers School",
+     "credentialCategory": "certificate",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Terricon Valley · Digital Department of Karaganda Region"
+     },
+     "description": "Completed the program and met all of its qualification requirements. July 7–27, 2025."
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Training for trackers",
+     "credentialCategory": "certificate",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Center AT"
+     },
+     "description": "Certificate No. 19 for completing the training for trackers. March 1–2, 2025, Almaty."
+    }
    ],
    "sameAs": [
     "https://www.instagram.com/hasanov5/",
@@ -362,7 +392,7 @@ details summary::-webkit-details-marker{display:none}
 <section class="page"><p class="crumbs"><a href="/en/">Home</a> / Ruslan Khasanov — about me</p><h1>Ruslan Khasanov — about me</h1><p class="lead">Business growth consultant · startup tracker · lecturer · National Qualifications System expert</p></section>
 <section><p>I am a business growth consultant based in Almaty and the founder of Revanite, a strategic growth studio. My background is in the corporate sector: CMO at the fiscal technology platform re:Kassa, Head of Digital Marketing at Home Credit Bank, Director of Product at Halyk Insurance, marketing team lead for the SME segment at Alfa Bank, and part of the team that launched Samsung Kazakhstan's online store.</p><p>Today I work independently. As a tracker, I support startups at Astana Hub, Almaty Hub, Terricon Valley, NURIS and IT Park. Through Revanite I run projects for companies in Kazakhstan and Kyrgyzstan — from strategy and sales to marketing, CRM and process automation. I teach digital marketing and web analytics at AlmaU and lead the Digital program at Qamalladin University. I am also an expert of the National Qualifications System of the Republic of Kazakhstan.</p><p>My approach: first identify where the business is losing growth and money, then invest. I treat strategy, sales, marketing and operations as one system, measured by revenue and payback.</p></section>
 <section><h2>Experience</h2><ul class="exp"><li><b>Revanite</b><span>Founder of a strategic growth studio</span></li><li><b>Kazakhstan tech hubs</b><span>Startup tracker; line tracker at the AIpreneurs accelerator</span></li><li><b>AlmaU, Qamalladin University, ICB College</b><span>Lecturer; head of the Digital program at Qamalladin University</span></li><li><b>National Qualifications System of Kazakhstan</b><span>Expert</span></li><li><b>re:Kassa</b><span>CMO (until 2026)</span></li><li><b>Halyk Insurance</b><span>Director of Product</span></li><li><b>Home Credit Bank</b><span>Head of Digital Marketing</span></li><li><b>Alfa Bank</b><span>Marketing Team Lead, SME segment</span></li><li><b>BI GROUP</b><span>Marketing Project Manager</span></li><li><b>Samsung Kazakhstan</b><span>Online store launch</span></li></ul></section>
-<section id="recognition"><h2>Recognition</h2><article class="award"><a href="/assets/awards/ai-month-2026.jpg" target="_blank" rel="noopener"><img src="/assets/awards/ai-month-2026.jpg" alt="Ministry of Artificial Intelligence and Digital Development of the Republic of Kazakhstan — 2026" width="1100" height="711" loading="lazy"></a><div><span class="tag">2026</span><h3>Ministry of Artificial Intelligence and Digital Development of the Republic of Kazakhstan</h3><p>Letter of gratitude for contributing to the organization of the AI MONTH events held as part of the Year of Digitalization and Artificial Intelligence. Signed by Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zh. Madiyev.</p><p class="award-link"><a href="/assets/awards/ai-month-2026.jpg" target="_blank" rel="noopener">Open the letter →</a></p></div></article></section><section id="talks"><h2>Talks</h2><ul class="rows"><li><span class="when">October 2026</span><div><h3>Almaty Hub Incubation</h3><p>Guest workshop “Go-to-market and first customer acquisition for AI, digital and traditional products”, program expert</p></div></li><li><span class="when">February 2025</span><div><h3>Qamalladin University</h3><p>Open session “New marketing for 2025: how the market has changed”</p></div></li><li><span class="when">October 2024</span><div><h3>Decentrathon · Astana Hub</h3><p>Lecture “Marketing of the future: AI in action”, streamed on YouTube</p></div></li><li><span class="when">August 2024</span><div><h3>NURIS · Nazarbayev University</h3><p>Guest lecture “Marketing fundamentals and its role in the modern world”, online</p></div></li><li><span class="when">2024</span><div><h3>Astana Hub · Sales Bootcamp</h3><p>Program expert</p></div></li><li><span class="when"></span><div><h3>TEW Business School</h3><p>Speaker at an open training</p></div></li></ul></section>
+<section id="certificates"><h2>Certificates</h2><div class="certs"><article class="cert"><a href="/assets/awards/terricon-trackers-2025.jpg" target="_blank" rel="noopener"><img src="/assets/awards/terricon-trackers-2025.jpg" alt="IT Project Trackers School — Terricon Valley · Digital Department of Karaganda Region" width="1000" height="707" loading="lazy"></a><span class="tag">July 2025</span><h3>IT Project Trackers School</h3><p class="org">Terricon Valley · Digital Department of Karaganda Region</p><p>Completed the program and met all of its qualification requirements. July 7–27, 2025.</p></article><article class="cert"><a href="/assets/awards/center-at-trackers-2025.jpg" target="_blank" rel="noopener"><img src="/assets/awards/center-at-trackers-2025.jpg" alt="Training for trackers — Center AT" width="707" height="1000" loading="lazy"></a><span class="tag">March 2025</span><h3>Training for trackers</h3><p class="org">Center AT</p><p>Certificate No. 19 for completing the training for trackers. March 1–2, 2025, Almaty.</p></article></div></section><section id="recognition"><h2>Recognition</h2><article class="award"><a href="/assets/awards/ai-month-2026.jpg" target="_blank" rel="noopener"><img src="/assets/awards/ai-month-2026.jpg" alt="Ministry of Artificial Intelligence and Digital Development of the Republic of Kazakhstan — 2026" width="1100" height="711" loading="lazy"></a><div><span class="tag">2026</span><h3>Ministry of Artificial Intelligence and Digital Development of the Republic of Kazakhstan</h3><p>Letter of gratitude for contributing to the organization of the AI MONTH events held as part of the Year of Digitalization and Artificial Intelligence. Signed by Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zh. Madiyev.</p><p class="award-link"><a href="/assets/awards/ai-month-2026.jpg" target="_blank" rel="noopener">Open the letter →</a></p></div></article></section><section id="talks"><h2>Talks</h2><ul class="rows"><li><span class="when">October 2026</span><div><h3>Almaty Hub Incubation</h3><p>Guest workshop “Go-to-market and first customer acquisition for AI, digital and traditional products”, program expert</p></div></li><li><span class="when">February 2025</span><div><h3>Qamalladin University</h3><p>Open session “New marketing for 2025: how the market has changed”</p></div></li><li><span class="when">October 2024</span><div><h3>Decentrathon · Astana Hub</h3><p>Lecture “Marketing of the future: AI in action”, streamed on YouTube</p></div></li><li><span class="when">August 2024</span><div><h3>NURIS · Nazarbayev University</h3><p>Guest lecture “Marketing fundamentals and its role in the modern world”, online</p></div></li><li><span class="when">2024</span><div><h3>Astana Hub · Sales Bootcamp</h3><p>Program expert</p></div></li><li><span class="when"></span><div><h3>TEW Business School</h3><p>Speaker at an open training</p></div></li></ul></section>
 <section><h2>Expertise</h2><p>Growth strategy, Startup tracking, Go-to-market, Sales funnel, Sales team audit, Unit economics, CRM: amoCRM, Bitrix24, Process automation, Business digitization, End-to-end analytics, Web analytics, GA4, Google Tag Manager, Mobile attribution, AppsFlyer, Performance marketing, Paid social, Google Ads, Meta Ads, TikTok Ads, Yandex Direct, AI in marketing, Generative Engine Optimization</p></section>
 <section><h2>Name spelling</h2><p>Ruslan Khasanov (Russian: Руслан Хасанов; full name Хасанов Руслан Фархадович). LinkedIn uses the spelling Ruslan Khassanov.</p></section></main>
 <footer id="contact"><div class="wrap">

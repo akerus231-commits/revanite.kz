@@ -156,6 +156,13 @@ details summary::-webkit-details-marker{display:none}
 .mnav-list a{padding:12px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--muted);font-size:16px}
 .mnav-list a:first-child{border-top:0}
 .mnav-list a[aria-current]{color:var(--text)}
+.certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cert{display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--surface)}
+.cert img{display:block;width:100%;height:240px;object-fit:contain;background:#fff;border-radius:8px;margin-bottom:8px}
+.cert .tag{color:var(--accent);font-size:13px}
+.cert h3{font-size:19px;margin:0}
+.cert .org{color:var(--text);font-size:15px}
+.cert p{color:var(--muted);font-size:15px}
 .award{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:32px;align-items:center}
 .award img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 .award .tag{color:var(--accent);font-size:13px;display:block;margin-bottom:8px}
@@ -164,6 +171,7 @@ details summary::-webkit-details-marker{display:none}
 .award-link a{color:var(--accent);text-decoration:none;font-weight:600;font-size:15px}
 @media (max-width:760px){
  .award{grid-template-columns:1fr;gap:20px}
+ .certs{grid-template-columns:1fr}
  body{font-size:16px}
  .bar{gap:8px}.brand span{display:none}
  nav{display:none}
@@ -252,6 +260,28 @@ details summary::-webkit-details-marker{display:none}
    ],
    "award": [
     "Ministry of Artificial Intelligence and Digital Development of the Republic of Kazakhstan: Letter of gratitude for contributing to the organization of the AI MONTH events held as part of the Year of Digitalization and Artificial Intelligence (2026)"
+   ],
+   "hasCredential": [
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "IT Project Trackers School",
+     "credentialCategory": "certificate",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Terricon Valley · Digital Department of Karaganda Region"
+     },
+     "description": "Completed the program and met all of its qualification requirements. July 7–27, 2025."
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Training for trackers",
+     "credentialCategory": "certificate",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Center AT"
+     },
+     "description": "Certificate No. 19 for completing the training for trackers. March 1–2, 2025, Almaty."
+    }
    ],
    "sameAs": [
     "https://www.instagram.com/hasanov5/",

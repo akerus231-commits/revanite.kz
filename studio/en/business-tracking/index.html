@@ -232,6 +232,13 @@ details summary::-webkit-details-marker{display:none}
  .principles{grid-template-columns:repeat(2,1fr)}
  .step:nth-child(2)::after{display:none}
 }
+.certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cert{display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--surface)}
+.cert img{display:block;width:100%;height:240px;object-fit:contain;background:#fff;border-radius:8px;margin-bottom:8px}
+.cert .tag{color:var(--accent);font-size:13px}
+.cert h3{font-size:19px;margin:0}
+.cert .org{color:var(--text);font-size:15px}
+.cert p{color:var(--muted);font-size:15px}
 .award{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:32px;align-items:center}
 .award img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 .award .tag{color:var(--accent);font-size:13px;display:block;margin-bottom:8px}
@@ -240,6 +247,7 @@ details summary::-webkit-details-marker{display:none}
 .award-link a{color:var(--accent);text-decoration:none;font-weight:600;font-size:15px}
 @media (max-width:760px){
  .award{grid-template-columns:1fr;gap:20px}
+ .certs{grid-template-columns:1fr}
  body{font-size:16px}
  .bar{gap:8px}.brand span{display:none}
  nav{display:none}
@@ -378,6 +386,28 @@ details summary::-webkit-details-marker{display:none}
    "award": [
     "Ministry of Artificial Intelligence and Digital Development of the Republic of Kazakhstan: Letter of gratitude for contributing to the organization of the AI MONTH events held as part of the Year of Digitalization and Artificial Intelligence (2026)"
    ],
+   "hasCredential": [
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "IT Project Trackers School",
+     "credentialCategory": "certificate",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Terricon Valley · Digital Department of Karaganda Region"
+     },
+     "description": "Completed the program and met all of its qualification requirements. July 7–27, 2025."
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Training for trackers",
+     "credentialCategory": "certificate",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Center AT"
+     },
+     "description": "Certificate No. 19 for completing the training for trackers. March 1–2, 2025, Almaty."
+    }
+   ],
    "sameAs": [
     "https://www.instagram.com/hasanov5/",
     "https://www.linkedin.com/in/ruslan-khassanov-0bb812202",
@@ -455,7 +485,7 @@ details summary::-webkit-details-marker{display:none}
 <a class="brand" href="/studio/en/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 26V6h7.5a5 5 0 0 1 0 10H10"/><path d="M15.5 16 22 26"/><path d="M4 29 28 3" stroke="#5B82C9" stroke-width="1.2"/></svg><span>Revanite</span></a>
 <nav aria-label="Main menu"><a href="/studio/en/" class="nav-home">Home</a><a href="/studio/en/services/" aria-current="page">Services</a><a href="/studio/en/cases/">Case studies</a><a href="/studio/en/education/">Education</a><a href="/studio/en/about/">Founder</a><a href="/studio/en/contact/">Contact</a><a href="/en/">Personal site</a></nav><details class="mnav"><summary>Menu</summary><div class="mnav-list"><a href="/studio/en/" class="nav-home">Home</a><a href="/studio/en/services/" aria-current="page">Services</a><a href="/studio/en/cases/">Case studies</a><a href="/studio/en/education/">Education</a><a href="/studio/en/about/">Founder</a><a href="/studio/en/contact/">Contact</a><a href="/en/">Personal site</a></div></details><a class="lang" href="/studio/business-tracking/" hreflang="ru" lang="ru" title="Русская версия">RU</a>
 </div></header>
-<main class="wrap"><section class="page"><p class="crumbs"><a href="/studio/en/">Home</a> / Business Tracking</p><p class="eyebrow">Business Tracking</p><h1>Business tracking and growth points</h1><p class="lead">A separate practice for entrepreneurs and business owners. Tracking helps develop the company systematically: identify constraints, frame and test hypotheses and move toward set goals.</p><div class="cta"><a class="btn" href="https://wa.me/77014584242" rel="noopener" target="_blank">Discuss a project</a><a class="btn ghost" href="https://t.me/messer66" rel="me noopener" target="_blank">Telegram</a></div></section><section><h2>What's included</h2><ul class="check"><li>Setting goals and key metrics</li><li>Analysis of the current business situation</li><li>Finding constraints and bottlenecks</li><li>Framing and testing hypotheses</li><li>Defining priority actions</li><li>Regular sessions and progress reviews</li><li>Working with metrics and results</li><li>Support with management decisions</li></ul></section><section><h2>How tracking differs from marketing management</h2><p class="answer">In Marketing Management we manage the company's marketing. In tracking we work with the entrepreneur on the business as a whole: goals, metrics, constraints and management decisions. A tracker does not do the work for the team — a tracker helps choose priorities and keep focus.</p></section><section style="padding-top:0"><p class="note"><b>Format:</b> Traction sessions every one to two weeks, a traction map, metric reviews between sessions.</p><p class="note">The founder of Revanite is a startup tracker at Astana Hub, Almaty Hub, Terricon Valley, NURIS and IT Park and a line tracker at the AIpreneurs accelerator.</p></section><section><h2>Startup tracking</h2><article class="case" id="track-1"><p class="metric-row"><b class="metric">×1.6</b><span class="metric-label">revenue growth</span></p><h2>Youtrade</h2><span class="tag">Tracking · Operations</span><h3>What changed</h3><ul><li>Revenue up 1.6×</li><li>Operating processes rebuilt</li><li>Founder moved out of day-to-day operations</li></ul></article><article class="case" id="track-2"><p class="metric-row"><b class="metric">3</b><span class="metric-label">first contracts in Kazakhstan</span></p><h2>InnMedia</h2><span class="tag">Tracking · Market entry</span><h3>What changed</h3><ul><li>Entry into the Kazakhstan market</li><li>First 3 contracts</li><li>Product adapted for the local market</li></ul></article><article class="case" id="track-3"><p class="metric-row"><b class="metric">30%</b><span class="metric-label">of revenue from an under-used affiliate channel</span></p><h2>Online school</h2><span class="tag">Tracking · Market strategy</span><h3>What changed</h3><ul><li>Sales analysis: foreign revenue came from the Russian-speaking diaspora</li><li>Priority markets shifted from the US to Uzbekistan and Turkey</li><li>Under-used affiliate channel identified, already generating about 30% of revenue</li></ul></article></section><section><div class="panel final"><h2 lang="en">Let's Find Your Next Growth Point.</h2><p class="answer">Tell us about your challenge. We will help you decide which marketing tools and solutions your business needs at its current stage to grow revenue.</p><div class="cta"><a class="btn" href="https://wa.me/77014584242" rel="noopener" target="_blank">Discuss a project</a><a class="btn ghost" href="https://t.me/messer66" rel="me noopener" target="_blank">Telegram</a></div></div></section></main>
+<main class="wrap"><section class="page"><p class="crumbs"><a href="/studio/en/">Home</a> / Business Tracking</p><p class="eyebrow">Business Tracking</p><h1>Business tracking and growth points</h1><p class="lead">A separate practice for entrepreneurs and business owners. Tracking helps develop the company systematically: identify constraints, frame and test hypotheses and move toward set goals.</p><div class="cta"><a class="btn" href="https://wa.me/77014584242" rel="noopener" target="_blank">Discuss a project</a><a class="btn ghost" href="https://t.me/messer66" rel="me noopener" target="_blank">Telegram</a></div></section><section><h2>What's included</h2><ul class="check"><li>Setting goals and key metrics</li><li>Analysis of the current business situation</li><li>Finding constraints and bottlenecks</li><li>Framing and testing hypotheses</li><li>Defining priority actions</li><li>Regular sessions and progress reviews</li><li>Working with metrics and results</li><li>Support with management decisions</li></ul></section><section><h2>How tracking differs from marketing management</h2><p class="answer">In Marketing Management we manage the company's marketing. In tracking we work with the entrepreneur on the business as a whole: goals, metrics, constraints and management decisions. A tracker does not do the work for the team — a tracker helps choose priorities and keep focus.</p></section><section style="padding-top:0"><p class="note"><b>Format:</b> Traction sessions every one to two weeks, a traction map, metric reviews between sessions.</p><p class="note">The founder of Revanite is a startup tracker at Astana Hub, Almaty Hub, Terricon Valley, NURIS and IT Park and a line tracker at the AIpreneurs accelerator. He completed the Terricon Valley IT Project Trackers School and the Center AT training for trackers (2025).</p></section><section><h2>Startup tracking</h2><article class="case" id="track-1"><p class="metric-row"><b class="metric">×1.6</b><span class="metric-label">revenue growth</span></p><h2>Youtrade</h2><span class="tag">Tracking · Operations</span><h3>What changed</h3><ul><li>Revenue up 1.6×</li><li>Operating processes rebuilt</li><li>Founder moved out of day-to-day operations</li></ul></article><article class="case" id="track-2"><p class="metric-row"><b class="metric">3</b><span class="metric-label">first contracts in Kazakhstan</span></p><h2>InnMedia</h2><span class="tag">Tracking · Market entry</span><h3>What changed</h3><ul><li>Entry into the Kazakhstan market</li><li>First 3 contracts</li><li>Product adapted for the local market</li></ul></article><article class="case" id="track-3"><p class="metric-row"><b class="metric">30%</b><span class="metric-label">of revenue from an under-used affiliate channel</span></p><h2>Online school</h2><span class="tag">Tracking · Market strategy</span><h3>What changed</h3><ul><li>Sales analysis: foreign revenue came from the Russian-speaking diaspora</li><li>Priority markets shifted from the US to Uzbekistan and Turkey</li><li>Under-used affiliate channel identified, already generating about 30% of revenue</li></ul></article></section><section><div class="panel final"><h2 lang="en">Let's Find Your Next Growth Point.</h2><p class="answer">Tell us about your challenge. We will help you decide which marketing tools and solutions your business needs at its current stage to grow revenue.</p><div class="cta"><a class="btn" href="https://wa.me/77014584242" rel="noopener" target="_blank">Discuss a project</a><a class="btn ghost" href="https://t.me/messer66" rel="me noopener" target="_blank">Telegram</a></div></div></section></main>
 <footer id="contact"><div class="wrap">
 <h2 class="footer-title">Revanite — Strategic Growth Partner</h2>
 <p class="footer-sub">Almaty · Working with businesses in Kazakhstan, Kyrgyzstan and the CIS</p>

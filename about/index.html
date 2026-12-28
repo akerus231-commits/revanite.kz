@@ -156,6 +156,13 @@ details summary::-webkit-details-marker{display:none}
 .mnav-list a{padding:12px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--muted);font-size:16px}
 .mnav-list a:first-child{border-top:0}
 .mnav-list a[aria-current]{color:var(--text)}
+.certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cert{display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--surface)}
+.cert img{display:block;width:100%;height:240px;object-fit:contain;background:#fff;border-radius:8px;margin-bottom:8px}
+.cert .tag{color:var(--accent);font-size:13px}
+.cert h3{font-size:19px;margin:0}
+.cert .org{color:var(--text);font-size:15px}
+.cert p{color:var(--muted);font-size:15px}
 .award{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:32px;align-items:center}
 .award img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 .award .tag{color:var(--accent);font-size:13px;display:block;margin-bottom:8px}
@@ -164,6 +171,7 @@ details summary::-webkit-details-marker{display:none}
 .award-link a{color:var(--accent);text-decoration:none;font-weight:600;font-size:15px}
 @media (max-width:760px){
  .award{grid-template-columns:1fr;gap:20px}
+ .certs{grid-template-columns:1fr}
  body{font-size:16px}
  .bar{gap:8px}.brand span{display:none}
  nav{display:none}
@@ -252,6 +260,28 @@ details summary::-webkit-details-marker{display:none}
    ],
    "award": [
     "Министерство искусственного интеллекта и цифрового развития Республики Казахстан: Благодарственное письмо за вклад в организацию мероприятий «AI MONTH» в рамках Года цифровизации и искусственного интеллекта (2026)"
+   ],
+   "hasCredential": [
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Школа трекеров IT-проектов",
+     "credentialCategory": "certificate",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Terricon Valley · Digital Department of Karaganda Region"
+     },
+     "description": "Завершил обучение и выполнил все квалификационные требования программы. 7–27 июля 2025."
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Тренинг для трекеров",
+     "credentialCategory": "certificate",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Center AT"
+     },
+     "description": "Сертификат № 19 о прохождении тренинга для трекеров. 1–2 марта 2025, Алматы."
+    }
    ],
    "sameAs": [
     "https://www.instagram.com/hasanov5/",
@@ -362,7 +392,7 @@ details summary::-webkit-details-marker{display:none}
 <section class="page"><p class="crumbs"><a href="/">Главная</a> / Руслан Хасанов — обо мне</p><h1>Руслан Хасанов — обо мне</h1><p class="lead">Консультант по росту бизнеса · трекер стартапов · преподаватель · эксперт НСК</p></section>
 <section><p>Я консультант по росту бизнеса из Алматы и основатель студии стратегического роста Revanite. Карьеру строил в корпоративном секторе: был CMO фискальной платформы re:Kassa, руководил digital-маркетингом в Home Credit Bank, занимал позицию директора по продукту в Halyk Insurance, был тимлидом маркетинга сегмента малого бизнеса в Alfa Bank, участвовал в запуске онлайн-магазина Samsung Kazakhstan.</p><p>Сегодня работаю независимо. Как трекер сопровождаю стартапы в Astana Hub, Almaty Hub, Terricon Valley, NURIS и IT Park. Через Revanite веду проекты для компаний Казахстана и Кыргызстана — от стратегии и продаж до маркетинга, CRM и автоматизации процессов. Преподаю digital-маркетинг и веб-аналитику в AlmaU, руковожу направлением «Диджитал» в Qamalladin University. Также эксперт Национальной системы квалификаций Республики Казахстан (НСК).</p><p>Мой подход: сначала определить, где бизнес теряет рост и деньги, и только затем инвестировать. Стратегию, продажи, маркетинг и процессы рассматриваю как единую систему, результат которой измеряется выручкой и окупаемостью.</p></section>
 <section><h2>Опыт</h2><ul class="exp"><li><b>Revanite</b><span>Основатель студии стратегического роста</span></li><li><b>IT-хабы Казахстана</b><span>Трекер стартапов; линейный трекер акселератора AIpreneurs</span></li><li><b>AlmaU, Qamalladin University, колледж ICB</b><span>Преподаватель; руководитель направления «Диджитал» в Qamalladin University</span></li><li><b>Национальная система квалификаций РК (НСК)</b><span>Эксперт</span></li><li><b>re:Kassa</b><span>CMO (до 2026)</span></li><li><b>Halyk Insurance</b><span>Директор по продукту</span></li><li><b>Home Credit Bank</b><span>Руководитель digital-маркетинга</span></li><li><b>Alfa Bank</b><span>Тимлид маркетинга, сегмент малого бизнеса</span></li><li><b>BI GROUP</b><span>Менеджер маркетинговых проектов</span></li><li><b>Samsung Kazakhstan</b><span>Запуск онлайн-магазина</span></li></ul></section>
-<section id="recognition"><h2>Благодарности</h2><article class="award"><a href="/assets/awards/ai-month-2026.jpg" target="_blank" rel="noopener"><img src="/assets/awards/ai-month-2026.jpg" alt="Министерство искусственного интеллекта и цифрового развития Республики Казахстан — 2026" width="1100" height="711" loading="lazy"></a><div><span class="tag">2026</span><h3>Министерство искусственного интеллекта и цифрового развития Республики Казахстан</h3><p>Благодарственное письмо за вклад в организацию мероприятий «AI MONTH» в рамках Года цифровизации и искусственного интеллекта. Подписано заместителем Премьер-Министра — министром искусственного интеллекта и цифрового развития Ж. Мадиевым.</p><p class="award-link"><a href="/assets/awards/ai-month-2026.jpg" target="_blank" rel="noopener">Открыть письмо →</a></p></div></article></section><section id="talks"><h2>Выступления</h2><ul class="rows"><li><span class="when">Октябрь 2026</span><div><h3>Almaty Hub Incubation</h3><p>Гостевой воркшоп «Go-to-market и первые шаги привлечения клиентов в AI, цифровых и традиционных продуктах», эксперт программы</p></div></li><li><span class="when">Февраль 2025</span><div><h3>Qamalladin University</h3><p>Открытый разбор «Новый маркетинг на 2025 год: как изменился рынок»</p></div></li><li><span class="when">Октябрь 2024</span><div><h3>Decentrathon · Astana Hub</h3><p>Лекция «Маркетинг будущего: ИИ в действии», трансляция на YouTube</p></div></li><li><span class="when">Август 2024</span><div><h3>NURIS · Nazarbayev University</h3><p>Гостевая лекция «Основы маркетинга и его роль в современном мире», онлайн</p></div></li><li><span class="when">2024</span><div><h3>Astana Hub · Sales Bootcamp</h3><p>Эксперт программы</p></div></li><li><span class="when"></span><div><h3>TEW Business School</h3><p>Спикер открытого тренинга</p></div></li></ul></section>
+<section id="certificates"><h2>Сертификаты</h2><div class="certs"><article class="cert"><a href="/assets/awards/terricon-trackers-2025.jpg" target="_blank" rel="noopener"><img src="/assets/awards/terricon-trackers-2025.jpg" alt="Школа трекеров IT-проектов — Terricon Valley · Digital Department of Karaganda Region" width="1000" height="707" loading="lazy"></a><span class="tag">Июль 2025</span><h3>Школа трекеров IT-проектов</h3><p class="org">Terricon Valley · Digital Department of Karaganda Region</p><p>Завершил обучение и выполнил все квалификационные требования программы. 7–27 июля 2025.</p></article><article class="cert"><a href="/assets/awards/center-at-trackers-2025.jpg" target="_blank" rel="noopener"><img src="/assets/awards/center-at-trackers-2025.jpg" alt="Тренинг для трекеров — Center AT" width="707" height="1000" loading="lazy"></a><span class="tag">Март 2025</span><h3>Тренинг для трекеров</h3><p class="org">Center AT</p><p>Сертификат № 19 о прохождении тренинга для трекеров. 1–2 марта 2025, Алматы.</p></article></div></section><section id="recognition"><h2>Благодарности</h2><article class="award"><a href="/assets/awards/ai-month-2026.jpg" target="_blank" rel="noopener"><img src="/assets/awards/ai-month-2026.jpg" alt="Министерство искусственного интеллекта и цифрового развития Республики Казахстан — 2026" width="1100" height="711" loading="lazy"></a><div><span class="tag">2026</span><h3>Министерство искусственного интеллекта и цифрового развития Республики Казахстан</h3><p>Благодарственное письмо за вклад в организацию мероприятий «AI MONTH» в рамках Года цифровизации и искусственного интеллекта. Подписано заместителем Премьер-Министра — министром искусственного интеллекта и цифрового развития Ж. Мадиевым.</p><p class="award-link"><a href="/assets/awards/ai-month-2026.jpg" target="_blank" rel="noopener">Открыть письмо →</a></p></div></article></section><section id="talks"><h2>Выступления</h2><ul class="rows"><li><span class="when">Октябрь 2026</span><div><h3>Almaty Hub Incubation</h3><p>Гостевой воркшоп «Go-to-market и первые шаги привлечения клиентов в AI, цифровых и традиционных продуктах», эксперт программы</p></div></li><li><span class="when">Февраль 2025</span><div><h3>Qamalladin University</h3><p>Открытый разбор «Новый маркетинг на 2025 год: как изменился рынок»</p></div></li><li><span class="when">Октябрь 2024</span><div><h3>Decentrathon · Astana Hub</h3><p>Лекция «Маркетинг будущего: ИИ в действии», трансляция на YouTube</p></div></li><li><span class="when">Август 2024</span><div><h3>NURIS · Nazarbayev University</h3><p>Гостевая лекция «Основы маркетинга и его роль в современном мире», онлайн</p></div></li><li><span class="when">2024</span><div><h3>Astana Hub · Sales Bootcamp</h3><p>Эксперт программы</p></div></li><li><span class="when"></span><div><h3>TEW Business School</h3><p>Спикер открытого тренинга</p></div></li></ul></section>
 <section><h2>Компетенции</h2><p>Стратегия роста, Трекинг стартапов, Go-to-market, Воронка продаж, Аудит отдела продаж, Юнит-экономика, CRM: amoCRM, Bitrix24, Автоматизация процессов, Оцифровка бизнеса, Сквозная аналитика, Веб-аналитика, GA4, Google Tag Manager, Мобильная атрибуция, AppsFlyer, Performance-маркетинг, Таргетированная реклама, Google Ads, Meta Ads, TikTok Ads, Яндекс Директ, AI в маркетинге, GEO</p></section>
 <section><h2>Как пишется имя</h2><p>Руслан Хасанов (полное имя — Хасанов Руслан Фархадович). Латиницей — Ruslan Khasanov; в LinkedIn используется написание Ruslan Khassanov.</p></section></main>
 <footer id="contact"><div class="wrap">

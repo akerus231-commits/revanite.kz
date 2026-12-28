@@ -232,6 +232,13 @@ details summary::-webkit-details-marker{display:none}
  .principles{grid-template-columns:repeat(2,1fr)}
  .step:nth-child(2)::after{display:none}
 }
+.certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cert{display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--surface)}
+.cert img{display:block;width:100%;height:240px;object-fit:contain;background:#fff;border-radius:8px;margin-bottom:8px}
+.cert .tag{color:var(--accent);font-size:13px}
+.cert h3{font-size:19px;margin:0}
+.cert .org{color:var(--text);font-size:15px}
+.cert p{color:var(--muted);font-size:15px}
 .award{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:32px;align-items:center}
 .award img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 .award .tag{color:var(--accent);font-size:13px;display:block;margin-bottom:8px}
@@ -240,6 +247,7 @@ details summary::-webkit-details-marker{display:none}
 .award-link a{color:var(--accent);text-decoration:none;font-weight:600;font-size:15px}
 @media (max-width:760px){
  .award{grid-template-columns:1fr;gap:20px}
+ .certs{grid-template-columns:1fr}
  body{font-size:16px}
  .bar{gap:8px}.brand span{display:none}
  nav{display:none}
@@ -377,6 +385,28 @@ details summary::-webkit-details-marker{display:none}
    ],
    "award": [
     "Министерство искусственного интеллекта и цифрового развития Республики Казахстан: Благодарственное письмо за вклад в организацию мероприятий «AI MONTH» в рамках Года цифровизации и искусственного интеллекта (2026)"
+   ],
+   "hasCredential": [
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Школа трекеров IT-проектов",
+     "credentialCategory": "certificate",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Terricon Valley · Digital Department of Karaganda Region"
+     },
+     "description": "Завершил обучение и выполнил все квалификационные требования программы. 7–27 июля 2025."
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Тренинг для трекеров",
+     "credentialCategory": "certificate",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Center AT"
+     },
+     "description": "Сертификат № 19 о прохождении тренинга для трекеров. 1–2 марта 2025, Алматы."
+    }
    ],
    "sameAs": [
     "https://www.instagram.com/hasanov5/",
