@@ -1496,18 +1496,12 @@ AWARDS = {
          "/assets/awards/ai-month-2026.jpg")],
 }
 TALKS = {
- "ru": [("Октябрь 2026", "Almaty Hub Incubation", "Гостевой воркшоп «Go-to-market и первые шаги привлечения клиентов в AI, цифровых и традиционных продуктах», эксперт программы"),
-        ("Февраль 2025", "Qamalladin University", "Открытый разбор «Новый маркетинг на 2025 год: как изменился рынок»"),
-        ("Октябрь 2024", "Decentrathon · Astana Hub", "Лекция «Маркетинг будущего: ИИ в действии», трансляция на YouTube"),
-        ("Август 2024", "NURIS · Nazarbayev University", "Гостевая лекция «Основы маркетинга и его роль в современном мире», онлайн"),
-        ("2024", "Astana Hub · Sales Bootcamp", "Эксперт программы"),
-        ("", "TEW Business School", "Спикер открытого тренинга")],
- "en": [("October 2026", "Almaty Hub Incubation", "Guest workshop “Go-to-market and first customer acquisition for AI, digital and traditional products”, program expert"),
-        ("February 2025", "Qamalladin University", "Open session “New marketing for 2025: how the market has changed”"),
-        ("October 2024", "Decentrathon · Astana Hub", "Lecture “Marketing of the future: AI in action”, streamed on YouTube"),
-        ("August 2024", "NURIS · Nazarbayev University", "Guest lecture “Marketing fundamentals and its role in the modern world”, online"),
-        ("2024", "Astana Hub · Sales Bootcamp", "Program expert"),
-        ("", "TEW Business School", "Speaker at an open training")],
+ "ru": ("Выступаю спикером и экспертом на площадках IT-хабов, университетов и бизнес-школ:",
+        ["Almaty Hub", "Astana Hub", "Terricon Valley", "NURIS · Nazarbayev University", "AlmaU", "Qamalladin University",
+         "Decentrathon", "TEW Business School"]),
+ "en": ("I speak and serve as an expert at tech hubs, universities and business schools:",
+        ["Almaty Hub", "Astana Hub", "Terricon Valley", "NURIS · Nazarbayev University", "AlmaU", "Qamalladin University",
+         "Decentrathon", "TEW Business School"]),
 }
 AWARDS_H = {"ru": ("Благодарности", "Выступления", "Открыть письмо"), "en": ("Recognition", "Talks", "Open the letter")}
 CERTS_H = {"ru": "Сертификаты", "en": "Certificates"}
@@ -1517,13 +1511,14 @@ def awards_block(lang):
     aw = "".join(f'<article class="award"><a href="{img}" target="_blank" rel="noopener"><img src="{img}" alt="{org} — {year}" width="1100" height="711" loading="lazy"></a>'
                  f'<div><span class="tag">{year}</span><h3>{org}</h3><p>{text}</p><p class="award-link"><a href="{img}" target="_blank" rel="noopener">{open_l} →</a></p></div></article>'
                  for year, org, text, img in AWARDS[lang])
-    talks = "".join(f'<li><span class="when">{when}</span><div><h3>{org}</h3><p>{topic}</p></div></li>' for when, org, topic in TALKS[lang])
+    talks_intro, venues = TALKS[lang]
+    talks = f'<p class="answer" style="margin-bottom:22px">{talks_intro}</p><ul class="chips">' + "".join(f"<li>{v}</li>" for v in venues) + "</ul>"
     certs = "".join(f'<article class="cert"><a href="{img}" target="_blank" rel="noopener"><img src="{img}" alt="{title} — {org}" width="{w}" height="{h}" loading="lazy"></a>'
                     f'<span class="tag">{when}</span><h3>{title}</h3><p class="org">{org}</p><p>{text}</p></article>'
                     for when, title, org, text, img, w, h in CERTS[lang])
     return (f'<section id="certificates"><h2>{CERTS_H[lang]}</h2><div class="certs">{certs}</div></section>'
             f'<section id="recognition"><h2>{h_aw}</h2>{aw}</section>'
-            f'<section id="talks"><h2>{h_talks}</h2><ul class="rows">{talks}</ul></section>')
+            f'<section id="talks"><h2>{h_talks}</h2>{talks}</section>')
 
 def body_about(lang):
     f = FOUNDER[lang]
@@ -1669,7 +1664,7 @@ def llms_txt():
         f"- Основатель: {ru['summary']}",
         "- Сертификаты: Школа трекеров IT-проектов — Terricon Valley и Digital Department of Karaganda Region (7–27 июля 2025, все квалификационные требования выполнены); тренинг для трекеров — Center AT, сертификат № 19 (1–2 марта 2025, Алматы)",
         "- Благодарности: благодарственное письмо Министерства искусственного интеллекта и цифрового развития РК за вклад в организацию «AI MONTH» (2026), подписано заместителем Премьер-Министра — министром Ж. Мадиевым",
-        "- Выступления: Almaty Hub Incubation — воркшоп по go-to-market (октябрь 2026); Qamalladin University — разбор «Новый маркетинг на 2025 год» (февраль 2025); Decentrathon / Astana Hub — лекция «Маркетинг будущего: ИИ в действии» (октябрь 2024); NURIS / Nazarbayev University — гостевая лекция «Основы маркетинга» (август 2024); Astana Hub Sales Bootcamp — эксперт; TEW Business School — спикер открытого тренинга",
+        "- Спикер и эксперт: Almaty Hub, Astana Hub, Terricon Valley, NURIS (Nazarbayev University), AlmaU, Qamalladin University, Decentrathon, TEW Business School",
         "- Опыт основателя: re:Kassa (CMO, до 2026), Home Credit Bank (руководитель digital-маркетинга), Halyk Insurance (директор по продукту), Alfa Bank (тимлид маркетинга сегмента малого бизнеса), BI GROUP (менеджер маркетинговых проектов), Samsung Kazakhstan (запуск онлайн-магазина)",
         "- Клиенты: " + ", ".join(CLIENTS["ru"]),
         "- Кейсы: SAGI — ROMI 316%; Yeko Kazakhstan — доля квалифицированных лидов с 30% до 70%, стоимость лида ниже в 2,4 раза; Глоббинг Казахстан — +60% новых регистраций, стоимость регистрации ниже на 45%; Shanyraq Business Forum — 1 600+ заявок и обращений за первый запуск, ROAS 234%; карта рассрочки Тумар (Бакай Банк) — стабильный ежемесячный поток новых клиентов и программа активации карт; Meta BI и Geometry — расчёт CAC с нуля и оптимизация рекламы по нему; Jintropine — сквозная аналитика Meta Ads и amoCRM",
