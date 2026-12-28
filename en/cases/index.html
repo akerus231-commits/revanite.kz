@@ -156,7 +156,14 @@ details summary::-webkit-details-marker{display:none}
 .mnav-list a{padding:12px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--muted);font-size:16px}
 .mnav-list a:first-child{border-top:0}
 .mnav-list a[aria-current]{color:var(--text)}
+.award{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:32px;align-items:center}
+.award img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.award .tag{color:var(--accent);font-size:13px;display:block;margin-bottom:8px}
+.award h3{font-size:20px;margin-bottom:10px}
+.award p{color:var(--muted)}
+.award-link a{color:var(--accent);text-decoration:none;font-weight:600;font-size:15px}
 @media (max-width:760px){
+ .award{grid-template-columns:1fr;gap:20px}
  body{font-size:16px}
  .bar{gap:8px}.brand span{display:none}
  nav{display:none}
@@ -242,6 +249,9 @@ details summary::-webkit-details-marker{display:none}
    "knowsLanguage": [
     "ru",
     "en"
+   ],
+   "award": [
+    "Ministry of Artificial Intelligence and Digital Development of the Republic of Kazakhstan: Letter of gratitude for contributing to the organization of the AI MONTH events held as part of the Year of Digitalization and Artificial Intelligence (2026)"
    ],
    "sameAs": [
     "https://www.instagram.com/hasanov5/",
