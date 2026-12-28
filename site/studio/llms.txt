@@ -10,7 +10,7 @@
 - Методология: Strategy → Management → Execution → Tracking & Growth; Education дополняет систему
 - Принципы работы: рост выручки как главная метрика; прозрачность процессов (регулярные отчёты и дашборды по расходам, заявкам, продажам); всегда на связи (один ответственный контакт, регулярные созвоны); ответственность до результата
 - Marketing Management: внешнее управление маркетингом — стратегия, план, бюджеты, постановка задач специалистам и подрядчикам, контроль, аналитика, качество лидов
-- Digital Growth: Meta Ads, Google Ads, сайты и лендинги (Tilda, AI-инструменты), GA4, Google Tag Manager, интеграция с CRM, отчёты и дашборды
+- Digital Growth (ключевое направление): таргетированная реклама в Instagram, Facebook и TikTok, Google Ads (поиск, Performance Max, YouTube, приложения), Яндекс Директ (поиск и РСЯ), сайты и лендинги (Tilda, AI-инструменты), GA4, Google Tag Manager, интеграция с CRM, отчёты и дашборды
 - Business Tracking: трекинг для предпринимателей — цели и показатели, ограничения, гипотезы, приоритеты, регулярный контроль прогресса
 - Education: обучение начинающих и действующих маркетологов и таргетологов; корпоративное обучение команд
 - Экспресс-диагностика бизнеса: $99 вместо $200, засчитывается при продолжении работы
@@ -23,8 +23,11 @@
 ## Страницы / Pages
 - [Revanite — Strategic Growth Partner | Маркетинг и рост бизнеса, Алматы](https://revanite.kz/studio/): Revanite — стратегический партнёр бизнеса в росте выручки: управление маркетингом, реклама, сайты и аналитика, трекинг и обучение. Алматы.
 - [Направления работы — Revanite](https://revanite.kz/studio/services/): Четыре направления Revanite: Marketing Management, Digital Growth, Business Tracking и Education. Экспресс-диагностика бизнеса за $99.
-- [Marketing Management — управление маркетингом бизнеса | Revanite](https://revanite.kz/studio/marketing-management/): Внешнее управление маркетингом для малого и среднего бизнеса: стратегия, план, бюджеты, управление подрядчиками, аналитика и качество лидов.
 - [Digital Growth — реклама, сайты и аналитика | Revanite](https://revanite.kz/studio/digital-growth/): Meta Ads и Google Ads, сайты и лендинги на Tilda, GA4, Google Tag Manager, сквозная аналитика и дашборды как часть системы привлечения клиентов.
+- [Таргетированная реклама в Instagram, Facebook и TikTok | Revanite](https://revanite.kz/studio/targeted-ads/): Настройка и ведение таргетированной рекламы в Instagram, Facebook и TikTok под заявки и продажи. Аналитика и CRM. Алматы, Казахстан, СНГ.
+- [Контекстная реклама Google Ads — настройка и ведение | Revanite](https://revanite.kz/studio/google-ads/): Google Ads: поиск, Performance Max, YouTube, реклама приложений, конверсии в GA4. Оптимизация по стоимости клиента. Казахстан и СНГ.
+- [Яндекс Директ — настройка и ведение рекламы | Revanite](https://revanite.kz/studio/yandex-direct/): Яндекс Директ: поиск и РСЯ, Яндекс Метрика и цели, ретаргетинг, оптимизация по стоимости заявки. Для бизнеса в Казахстане и СНГ.
+- [Marketing Management — управление маркетингом бизнеса | Revanite](https://revanite.kz/studio/marketing-management/): Внешнее управление маркетингом для малого и среднего бизнеса: стратегия, план, бюджеты, управление подрядчиками, аналитика и качество лидов.
 - [Business Tracking — трекинг бизнеса | Revanite](https://revanite.kz/studio/business-tracking/): Трекинг для предпринимателей: цели и показатели, поиск ограничений, проверка гипотез, приоритеты и регулярный контроль прогресса.
 - [Обучение маркетингу и таргетированной рекламе | Revanite](https://revanite.kz/studio/education/): Практическое обучение интернет-маркетингу, Meta Ads, Google Ads и веб-аналитике для специалистов и корпоративные программы для команд.
 - [Кейсы и проекты — Revanite](https://revanite.kz/studio/cases/): Кейсы Revanite: ROMI 316% для SAGI, лид в 2,4 раза дешевле для Yeko, −45% к стоимости регистрации в Глоббинг, ROAS 234% для Shanyraq.
@@ -33,8 +36,11 @@
 - [Контакты — Revanite](https://revanite.kz/studio/contact/): Связаться с Revanite: Telegram @messer66, WhatsApp и телефон +7 701 458 42 42, Instagram, LinkedIn. Алматы, Казахстан.
 - [Revanite — Strategic Growth Partner | Marketing and business growth, Almaty](https://revanite.kz/studio/en/): Revanite is a strategic partner for revenue growth: marketing management, ads, websites and analytics, business tracking and marketing education.
 - [Services — Revanite](https://revanite.kz/studio/en/services/): Revanite's four practices: Marketing Management, Digital Growth, Business Tracking and Education. A $99 business check-up to get started.
-- [Marketing Management — outsourced marketing leadership | Revanite](https://revanite.kz/studio/en/marketing-management/): External marketing management for small and mid-sized businesses: strategy, plan, budgets, contractor management, analytics and lead quality.
 - [Digital Growth — ads, websites and analytics | Revanite](https://revanite.kz/studio/en/digital-growth/): Meta Ads and Google Ads, Tilda websites and landing pages, GA4, Google Tag Manager, end-to-end analytics and dashboards as one acquisition system.
+- [Paid social ads on Instagram, Facebook and TikTok | Revanite](https://revanite.kz/studio/en/targeted-ads/): Setup and management of paid social ads on Instagram, Facebook and TikTok for leads and sales, with analytics and CRM. Almaty, Kazakhstan.
+- [Google Ads management | Revanite](https://revanite.kz/studio/en/google-ads/): Google Ads: search, Performance Max, YouTube, app campaigns and GA4 conversions, optimized for cost per customer. Kazakhstan and the CIS.
+- [Yandex Direct advertising | Revanite](https://revanite.kz/studio/en/yandex-direct/): Yandex Direct: search and the Yandex Advertising Network, Metrica goals, retargeting and cost-per-lead optimization. Kazakhstan and the CIS.
+- [Marketing Management — outsourced marketing leadership | Revanite](https://revanite.kz/studio/en/marketing-management/): External marketing management for small and mid-sized businesses: strategy, plan, budgets, contractor management, analytics and lead quality.
 - [Business Tracking — tracking for entrepreneurs | Revanite](https://revanite.kz/studio/en/business-tracking/): Business tracking for entrepreneurs: goals and metrics, finding constraints, testing hypotheses, priorities and regular progress reviews.
 - [Marketing and paid social training | Revanite](https://revanite.kz/studio/en/education/): Hands-on training in online marketing, Meta Ads, Google Ads and web analytics for specialists, plus corporate programs for teams.
 - [Case studies — Revanite](https://revanite.kz/studio/en/cases/): Revanite case studies: 316% ROMI for SAGI, 2.4× cheaper leads for Yeko, 45% lower cost per sign-up at Globbing, 234% ROAS for Shanyraq.

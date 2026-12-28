@@ -216,11 +216,11 @@ T = {
 KNOWS = {
  "ru": ["Стратегия роста", "Трекинг стартапов", "Go-to-market", "Воронка продаж", "Аудит отдела продаж", "Юнит-экономика",
         "CRM: amoCRM, Bitrix24", "Автоматизация процессов", "Оцифровка бизнеса", "Сквозная аналитика", "Веб-аналитика", "GA4",
-        "Google Tag Manager", "Мобильная атрибуция", "AppsFlyer", "Performance-маркетинг", "Google Ads", "Meta Ads",
+        "Google Tag Manager", "Мобильная атрибуция", "AppsFlyer", "Performance-маркетинг", "Таргетированная реклама", "Google Ads", "Meta Ads", "TikTok Ads", "Яндекс Директ",
         "AI в маркетинге", "GEO"],
  "en": ["Growth strategy", "Startup tracking", "Go-to-market", "Sales funnel", "Sales team audit", "Unit economics",
         "CRM: amoCRM, Bitrix24", "Process automation", "Business digitization", "End-to-end analytics", "Web analytics", "GA4",
-        "Google Tag Manager", "Mobile attribution", "AppsFlyer", "Performance marketing", "Google Ads", "Meta Ads",
+        "Google Tag Manager", "Mobile attribution", "AppsFlyer", "Performance marketing", "Paid social", "Google Ads", "Meta Ads", "TikTok Ads", "Yandex Direct",
         "AI in marketing", "Generative Engine Optimization"],
 }
 
@@ -314,7 +314,7 @@ SERVICES = {
    ["Стратегия роста и медиаплан с расчётом окупаемости",
     "Аудит воронки и отдела продаж: этапы сделки, конверсии, коммуникации с клиентами",
     "Оцифровка и автоматизация: CRM (amoCRM, Bitrix24), интеграции, чат-боты",
-    "Performance-маркетинг: Google Ads, Meta Ads, TikTok Ads",
+    "Performance-маркетинг: таргет в Instagram, Facebook и TikTok, Google Ads, Яндекс Директ",
     "Сквозная аналитика: GA4, Google Tag Manager, Яндекс Метрика, Meta Pixel и Conversions API, AppsFlyer — от рекламы до продажи в CRM",
     "Дашборды в Looker Studio и отчётность план-факт"],
    "проектная работа или ежемесячное сопровождение с еженедельной отчётностью."),
@@ -337,7 +337,7 @@ SERVICES = {
    ["Growth strategy and media plan with payback modeling",
     "Sales funnel and sales team audit: deal stages, conversion rates, customer communication",
     "Digitization and automation: CRM (amoCRM, Bitrix24), integrations, chatbots",
-    "Performance marketing: Google Ads, Meta Ads, TikTok Ads",
+    "Performance marketing: paid social on Instagram, Facebook and TikTok, Google Ads, Yandex Direct",
     "End-to-end analytics: GA4, Google Tag Manager, Yandex Metrica, Meta Pixel and Conversions API, AppsFlyer — from ad to sale in the CRM",
     "Looker Studio dashboards and plan-vs-actual reporting"],
    "project-based or ongoing monthly engagement with weekly reporting."),

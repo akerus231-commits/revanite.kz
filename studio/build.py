@@ -112,9 +112,152 @@ CASES = {
  ],
 }
 
-PAGES = ["", "services", "marketing-management", "digital-growth", "business-tracking", "education", "cases", "about", "teaching", "contact"]
+# Посадочные страницы каналов Digital Growth (под поисковые запросы)
+CHANNEL_SLUGS = ["targeted-ads", "google-ads", "yandex-direct"]
+CHANNELS = {
+ "ru": {
+  "targeted-ads": {
+   "card": "Таргетированная реклама", "platforms": "Instagram · Facebook · TikTok",
+   "h1": "Таргетированная реклама в Instagram, Facebook и TikTok",
+   "lead": "Настраиваем и ведём таргетированную рекламу в Meta (Instagram и Facebook) и TikTok под заявки и продажи, а не под охваты. Реклама связана с аналитикой и CRM, поэтому видно, во сколько обходится клиент.",
+   "blocks": [("Что входит", ["Анализ аудитории и оффера, гипотезы для тестов",
+                              "Структура рекламного кабинета без лишней фрагментации кампаний",
+                              "Лид-формы, трафик на сайт и в WhatsApp, кампании на конверсии",
+                              "Продвижение мобильных приложений",
+                              "Тестирование связок «аудитория — оффер — креатив»",
+                              "Meta Pixel и Conversions API, настройка событий и конверсий",
+                              "Оптимизация по стоимости заявки и качеству лидов",
+                              "Еженедельная отчётность: расходы, заявки, продажи"])],
+   "for": ["Бизнесу, которому нужны заявки из Instagram, Facebook и TikTok",
+           "Компаниям, у которых таргет уже работает, но заявки дорогие или некачественные",
+           "Проектам, которым важно видеть путь от рекламы до продажи в CRM"],
+   "cases": [1, 0, 5],
+   "faq": [("Чем таргет в Revanite отличается от работы таргетолога?", "Таргетолог обычно отвечает за настройку кабинета и стоимость клика или заявки. Мы смотрим дальше: на качество лидов, конверсию в продажу и окупаемость, связываем рекламу с CRM и аналитикой. Настройка кампаний — часть этой системы."),
+           ("Какие форматы таргетированной рекламы вы ведёте?", "Лид-формы Meta, кампании на трафик и конверсии на сайте, переписки в WhatsApp, продвижение мобильных приложений, а также рекламу в TikTok."),
+           ("С какими странами вы работаете?", "Основные проекты — в Казахстане и Кыргызстане, а также в других странах СНГ.")],
+  },
+  "google-ads": {
+   "card": "Google Ads", "platforms": "Поиск · Performance Max · YouTube · приложения",
+   "h1": "Контекстная реклама Google Ads",
+   "lead": "Поисковая реклама, Performance Max, YouTube и продвижение приложений в Google Ads — с настройкой конверсий в GA4 и оптимизацией по стоимости клиента, а не по кликам.",
+   "blocks": [("Что входит", ["Аудит текущего аккаунта Google Ads",
+                              "Семантика, минус-слова и структура поисковых кампаний",
+                              "Performance Max, медийная сеть и YouTube — когда это оправдано задачей",
+                              "Кампании для мобильных приложений и связка с AppsFlyer",
+                              "Настройка конверсий через GA4 и Google Tag Manager",
+                              "Оптимизация ставок по стоимости заявки и клиента",
+                              "Еженедельная отчётность: расходы, заявки, продажи"])],
+   "for": ["Бизнесу, клиенты которого ищут товар или услугу в Google",
+           "Мобильным приложениям, которым нужны установки и целевые действия",
+           "Компаниям, у которых Google Ads уже работает, но непонятно, что окупается"],
+   "cases": [4],
+   "faq": [("Что эффективнее: Google Ads или таргет в Instagram?", "Зависит от спроса. Если клиенты уже ищут ваш продукт, поисковая реклама Google обычно приводит более «горячие» заявки. Если спрос нужно формировать, лучше работает таргет. Часто каналы работают вместе — их соотношение определяем по данным."),
+           ("Настраиваете ли вы аналитику для Google Ads?", "Да: GA4, Google Tag Manager, события и конверсии, импорт конверсий в Google Ads, для приложений — связка с AppsFlyer."),
+           ("Можно ли передать вам уже работающий аккаунт?", "Да. Начинаем с аудита: структура кампаний, семантика, настройка конверсий и то, какие кампании реально приносят заявки.")],
+  },
+  "yandex-direct": {
+   "card": "Яндекс Директ", "platforms": "Поиск · Рекламная сеть Яндекса · Метрика",
+   "h1": "Яндекс Директ",
+   "lead": "Поисковая реклама и Рекламная сеть Яндекса (РСЯ) с настройкой Яндекс Метрики и целей — для бизнеса, клиенты которого ищут в Яндексе.",
+   "blocks": [("Что входит", ["Семантика и структура кампаний в Директе",
+                              "Поиск и Рекламная сеть Яндекса (РСЯ)",
+                              "Яндекс Метрика: цели, конверсии, сегменты",
+                              "Ретаргетинг по аудиториям Метрики",
+                              "Оптимизация по стоимости заявки и качеству обращений",
+                              "Еженедельная отчётность: расходы, заявки, продажи"])],
+   "for": ["Бизнесу в Казахстане и СНГ, клиенты которого ищут в Яндексе",
+           "Компаниям, которые хотят дополнить Google Ads вторым поисковым каналом",
+           "Проектам, где важно видеть путь клиента в Метрике и CRM"],
+   "cases": [],
+   "faq": [("Нужен ли Яндекс Директ в Казахстане, если есть Google Ads?", "Зависит от аудитории. Часть пользователей в Казахстане ищет в Яндексе, поэтому Директ может приносить дополнительные заявки. Решение принимаем по данным: тестовый запуск и сравнение стоимости заявки с Google Ads."),
+           ("Настраиваете ли вы Яндекс Метрику?", "Да: цели, конверсии, сегменты аудиторий для ретаргетинга и связка с CRM.")],
+  },
+ },
+ "en": {
+  "targeted-ads": {
+   "card": "Paid social ads", "platforms": "Instagram · Facebook · TikTok",
+   "h1": "Paid social advertising on Instagram, Facebook and TikTok",
+   "lead": "We set up and run paid social campaigns on Meta (Instagram and Facebook) and TikTok for leads and sales, not reach. Ads are connected to analytics and the CRM, so you can see what a customer costs.",
+   "blocks": [("What's included", ["Audience and offer analysis, hypotheses to test",
+                                   "Ad account structure without excessive campaign fragmentation",
+                                   "Lead forms, website and WhatsApp traffic, conversion campaigns",
+                                   "Mobile app promotion",
+                                   "Testing audience, offer and creative combinations",
+                                   "Meta Pixel and Conversions API, event and conversion setup",
+                                   "Optimizing for cost per lead and lead quality",
+                                   "Weekly reporting: spend, leads, sales"])],
+   "for": ["Businesses that need leads from Instagram, Facebook and TikTok",
+           "Companies already running paid social whose leads are expensive or low quality",
+           "Projects that need to see the path from ad to sale in the CRM"],
+   "cases": [1, 0, 5],
+   "faq": [("How is Revanite different from a freelance media buyer?", "A media buyer usually owns account setup and cost per click or lead. We look further: lead quality, conversion to sales and payback, and we connect ads to the CRM and analytics. Campaign setup is one part of that system."),
+           ("Which paid social formats do you run?", "Meta lead forms, traffic and website conversion campaigns, WhatsApp conversations, mobile app promotion, and TikTok ads."),
+           ("Which countries do you work in?", "Most projects are in Kazakhstan and Kyrgyzstan, as well as other CIS countries.")],
+  },
+  "google-ads": {
+   "card": "Google Ads", "platforms": "Search · Performance Max · YouTube · apps",
+   "h1": "Google Ads search and performance advertising",
+   "lead": "Search, Performance Max, YouTube and app campaigns in Google Ads — with conversion tracking in GA4 and optimization for cost per customer, not clicks.",
+   "blocks": [("What's included", ["Audit of the existing Google Ads account",
+                                   "Keywords, negative keywords and search campaign structure",
+                                   "Performance Max, Display and YouTube — when the goal justifies it",
+                                   "App campaigns and AppsFlyer integration",
+                                   "Conversion tracking via GA4 and Google Tag Manager",
+                                   "Bid optimization for cost per lead and per customer",
+                                   "Weekly reporting: spend, leads, sales"])],
+   "for": ["Businesses whose customers search for their product or service on Google",
+           "Mobile apps that need installs and in-app actions",
+           "Companies already running Google Ads without a clear view of what pays back"],
+   "cases": [4],
+   "faq": [("Which works better: Google Ads or Instagram ads?", "It depends on demand. If customers already search for your product, Google search ads usually bring warmer leads. If demand has to be created, paid social works better. Often the channels work together, and we set the mix based on data."),
+           ("Do you set up analytics for Google Ads?", "Yes: GA4, Google Tag Manager, events and conversions, conversion import into Google Ads, and AppsFlyer for apps."),
+           ("Can you take over an account that is already running?", "Yes. We start with an audit: campaign structure, keywords, conversion setup and which campaigns actually bring leads.")],
+  },
+  "yandex-direct": {
+   "card": "Yandex Direct", "platforms": "Search · Yandex Advertising Network · Metrica",
+   "h1": "Yandex Direct advertising",
+   "lead": "Search ads and the Yandex Advertising Network with Yandex Metrica goals — for businesses whose customers search on Yandex.",
+   "blocks": [("What's included", ["Keywords and campaign structure in Yandex Direct",
+                                   "Search and the Yandex Advertising Network",
+                                   "Yandex Metrica: goals, conversions, segments",
+                                   "Retargeting with Metrica audiences",
+                                   "Optimizing for cost per lead and inquiry quality",
+                                   "Weekly reporting: spend, leads, sales"])],
+   "for": ["Businesses in Kazakhstan and the CIS whose customers search on Yandex",
+           "Companies that want a second search channel alongside Google Ads",
+           "Projects that need to see the customer journey in Metrica and the CRM"],
+   "cases": [],
+   "faq": [("Is Yandex Direct worth it in Kazakhstan if I already run Google Ads?", "It depends on your audience. Some users in Kazakhstan search on Yandex, so Direct can bring additional leads. We decide based on data: a test launch and a cost-per-lead comparison with Google Ads."),
+           ("Do you set up Yandex Metrica?", "Yes: goals, conversions, audience segments for retargeting and CRM integration.")],
+  },
+ },
+}
+CHANNEL_META = {
+ "ru": {
+  "targeted-ads": ("Таргетированная реклама в Instagram, Facebook и TikTok | Revanite",
+                   "Настройка и ведение таргетированной рекламы в Instagram, Facebook и TikTok под заявки и продажи. Аналитика и CRM. Алматы, Казахстан, СНГ."),
+  "google-ads": ("Контекстная реклама Google Ads — настройка и ведение | Revanite",
+                 "Google Ads: поиск, Performance Max, YouTube, реклама приложений, конверсии в GA4. Оптимизация по стоимости клиента. Казахстан и СНГ."),
+  "yandex-direct": ("Яндекс Директ — настройка и ведение рекламы | Revanite",
+                    "Яндекс Директ: поиск и РСЯ, Яндекс Метрика и цели, ретаргетинг, оптимизация по стоимости заявки. Для бизнеса в Казахстане и СНГ."),
+ },
+ "en": {
+  "targeted-ads": ("Paid social ads on Instagram, Facebook and TikTok | Revanite",
+                   "Setup and management of paid social ads on Instagram, Facebook and TikTok for leads and sales, with analytics and CRM. Almaty, Kazakhstan."),
+  "google-ads": ("Google Ads management | Revanite",
+                 "Google Ads: search, Performance Max, YouTube, app campaigns and GA4 conversions, optimized for cost per customer. Kazakhstan and the CIS."),
+  "yandex-direct": ("Yandex Direct advertising | Revanite",
+                    "Yandex Direct: search and the Yandex Advertising Network, Metrica goals, retargeting and cost-per-lead optimization. Kazakhstan and the CIS."),
+ },
+}
+CHANNELS_BLOCK = {
+ "ru": ("Каналы привлечения", "Ведём рекламу во всех основных каналах — и смотрим на них вместе, а не по отдельности: какой канал приносит заявки и продажи по приемлемой цене.", "Подробнее"),
+ "en": ("Acquisition channels", "We run advertising across the main channels and look at them together, not separately: which channel brings leads and sales at an acceptable cost.", "Learn more"),
+}
+
+PAGES = ["", "services", "digital-growth", "targeted-ads", "google-ads", "yandex-direct", "marketing-management", "business-tracking", "education", "cases", "about", "teaching", "contact"]
 NAV = ["", "services", "cases", "education", "about", "contact"]
-DIR_SLUGS = ["marketing-management", "digital-growth", "business-tracking", "education"]
+DIR_SLUGS = ["digital-growth", "marketing-management", "business-tracking", "education"]
 
 # Трекинг: (цифра, подпись, название, теги, что изменилось)
 TRACK = {
@@ -310,7 +453,7 @@ METHOD_EDU = {
 DIRS = {
  "ru": {
   "marketing-management": {
-   "name": "Marketing Management", "label": "Управление маркетингом", "badge": "Ключевое направление",
+   "name": "Marketing Management", "label": "Управление маркетингом", "badge": "",
    "short": "Становимся внешним маркетинговым партнёром компании: стратегия, план, бюджеты, постановка задач специалистам и подрядчикам, контроль и аналитика.",
    "value": "Маркетинг управляется как система и работает на рост выручки.",
    "h1": "Управление маркетингом бизнеса",
@@ -333,12 +476,12 @@ DIRS = {
    "cases": [0, 2, 5], "diag": True,
   },
   "digital-growth": {
-   "name": "Digital Growth", "label": "Реклама, сайты и аналитика", "badge": "",
-   "short": "Реализуем стратегию на практике: реклама в Meta и Google, сайты и лендинги, GA4, Google Tag Manager, отчёты и дашборды.",
+   "name": "Digital Growth", "label": "Реклама, сайты и аналитика", "badge": "Ключевое направление",
+   "short": "Реализуем стратегию на практике: таргет в Instagram, Facebook и TikTok, Google Ads и Яндекс Директ, сайты и лендинги, GA4, отчёты и дашборды.",
    "value": "Каждый digital-инструмент работает на рост заявок и выручки.",
    "h1": "Digital-маркетинг и развитие онлайн-каналов",
    "lead": "Практическая сторона работы Revanite: мы не только определяем стратегию, но и помогаем её реализовать. Реклама, сайт и аналитика подключаются под конкретную задачу бизнеса и оцениваются по результату.",
-   "blocks": [("Онлайн-реклама", ["Meta Ads (Facebook и Instagram)", "Google Ads", "Настройка и оптимизация рекламных кампаний",
+   "blocks": [("Онлайн-реклама", ["Таргет: Meta Ads (Instagram и Facebook), TikTok Ads", "Google Ads: поиск, Performance Max, YouTube, приложения", "Яндекс Директ: поиск и РСЯ", "Настройка и оптимизация рекламных кампаний",
                                  "Разработка рекламных гипотез", "Анализ эффективности рекламы", "Управление рекламными бюджетами"]),
               ("Создание сайтов", ["Разработка сайтов для бизнеса", "Лендинги и посадочные страницы", "Сайты для продуктов и услуг",
                                   "Структура и прототипирование", "UX/UI и конверсионная логика",
@@ -379,7 +522,7 @@ DIRS = {
  },
  "en": {
   "marketing-management": {
-   "name": "Marketing Management", "label": "Marketing management", "badge": "Core practice",
+   "name": "Marketing Management", "label": "Marketing management", "badge": "",
    "short": "We act as the company's external marketing partner: strategy, plan, budgets, briefing specialists and contractors, control and analytics.",
    "value": "Marketing is managed as a system and drives revenue growth.",
    "h1": "Managing your business's marketing",
@@ -402,12 +545,12 @@ DIRS = {
    "cases": [0, 2, 5], "diag": True,
   },
   "digital-growth": {
-   "name": "Digital Growth", "label": "Ads, websites and analytics", "badge": "",
-   "short": "We put the strategy into practice: Meta and Google ads, websites and landing pages, GA4, Google Tag Manager, reports and dashboards.",
+   "name": "Digital Growth", "label": "Ads, websites and analytics", "badge": "Core practice",
+   "short": "We put the strategy into practice: paid social on Instagram, Facebook and TikTok, Google Ads and Yandex Direct, websites and landing pages, GA4, reports and dashboards.",
    "value": "Every digital tool works toward more leads and revenue.",
    "h1": "Digital marketing and online channel development",
    "lead": "The hands-on side of Revanite: we do not just define the strategy, we help implement it. Ads, the website and analytics are set up for a specific business objective and judged by results.",
-   "blocks": [("Online advertising", ["Meta Ads (Facebook and Instagram)", "Google Ads", "Campaign setup and optimization",
+   "blocks": [("Online advertising", ["Paid social: Meta Ads (Instagram and Facebook), TikTok Ads", "Google Ads: search, Performance Max, YouTube, apps", "Yandex Direct: search and the Yandex Advertising Network", "Campaign setup and optimization",
                                      "Ad hypothesis development", "Ad performance analysis", "Ad budget management"]),
               ("Websites", ["Business websites", "Landing pages", "Websites for products and services",
                             "Structure and prototyping", "UX/UI and conversion logic",
@@ -674,6 +817,10 @@ H1 = {
         "about": "Founder", "teaching": "Teaching and talks", "contact": "Contact"},
 }
 
+for _l in ("ru", "en"):
+    META[_l].update(CHANNEL_META[_l])
+    H1[_l].update({_s: CHANNELS[_l][_s]["card"] for _s in CHANNEL_SLUGS})
+
 KNOWS = {
  "ru": ["Стратегия роста", "Трекинг стартапов", "Go-to-market", "Воронка продаж", "Аудит отдела продаж", "Юнит-экономика",
         "CRM: amoCRM, Bitrix24", "Автоматизация процессов", "Оцифровка бизнеса", "Сквозная аналитика", "Веб-аналитика", "GA4",
@@ -837,6 +984,13 @@ def schema(lang, slug):
         graph.append(service(lang, slug))
     if slug == "services":
         graph += [service(lang, s) for s in DIR_SLUGS]
+    if slug in CHANNEL_SLUGS:
+        c = CHANNELS[lang][slug]
+        graph.append({"@type": "Service", "@id": url(lang, slug) + "#service", "name": c["h1"], "serviceType": c["card"],
+                      "description": c["lead"], "url": url(lang, slug), "provider": {"@id": BASE + "/#org"},
+                      "areaServed": ["KZ", "KG", "CIS"], "isRelatedTo": {"@id": url(lang, "digital-growth") + "#service"}})
+        graph.append({"@type": "FAQPage", "@id": url(lang, slug) + "#faq", "inLanguage": lang,
+                      "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in c["faq"]]})
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1)
 
 LOGO = ('<svg class="logo" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" '
@@ -1216,6 +1370,8 @@ def body_direction(lang, slug):
     else:
         cards = "".join(f'<article class="card"><h3>{h}</h3>{checklist(items)}</article>' for h, items in blocks)
         out.append(f'<section><h2>{"Что входит" if ru else "What we do"}</h2><div class="cards">{cards}</div></section>')
+    if slug == "digital-growth":
+        out.append(channels_section(lang))
     if "for" in d:
         out.append(f'<section><div class="split"><div><h2>{d["for_h2"]}</h2>{checklist(d["for"])}</div>'
                    f'<div class="panel approach"><p class="eyebrow">{d["result_h2"]}</p><p class="answer">{d["result"]}</p></div></div></section>')
@@ -1232,6 +1388,37 @@ def body_direction(lang, slug):
         out.append(f'<section>{head("Кейсы направления" if ru else "Related case studies", path(lang,"cases"), HOME[lang]["cases_all"])}<div class="projects">{cards}</div></section>')
     if slug == "business-tracking":
         out.append(f'<section><h2>{CASES_PAGE[lang]["tracking"]}</h2>' + "".join(track_article(lang, n, tr) for n, tr in enumerate(TRACK[lang], 1)) + "</section>")
+    out.append(f'<section><div class="panel final"><h2 lang="en">{HOME[lang]["final_h2"]}</h2><p class="answer">{HOME[lang]["final_text"]}</p>{cta_row(lang)}</div></section>')
+    return "".join(out)
+
+def channel_cards(lang, skip=None):
+    more = CHANNELS_BLOCK[lang][2]
+    return "".join(f'<article class="card"><h3>{CHANNELS[lang][s]["card"]}</h3><p>{CHANNELS[lang][s]["platforms"]}</p>'
+                   f'<p class="card-links"><a href="{path(lang, s)}">{more} →</a></p></article>' for s in CHANNEL_SLUGS if s != skip)
+
+def channels_section(lang):
+    title, text, _ = CHANNELS_BLOCK[lang]
+    return f'<section id="channels"><h2>{title}</h2><p class="answer" style="margin-bottom:28px">{text}</p><div class="cards">{channel_cards(lang)}</div></section>'
+
+def body_channel(lang, slug):
+    c = CHANNELS[lang][slug]
+    ru = lang == "ru"
+    dg = path(lang, "digital-growth")
+    out = [f'<section class="page">{crumbs(lang, slug)}<p class="eyebrow">Digital Growth · {c["platforms"]}</p><h1>{c["h1"]}</h1>'
+           f'<p class="lead">{c["lead"]}</p>{cta_row(lang)}</section>']
+    h, items = c["blocks"][0]
+    out.append(f'<section><h2>{h}</h2>{checklist(items)}</section>')
+    part = ("Реклама — часть направления Digital Growth: вместе с сайтом, аналитикой и CRM. Отчёт каждую неделю — по заявкам и продажам, а не по кликам."
+            if ru else "Advertising is part of the Digital Growth practice, together with the website, analytics and the CRM. A weekly report on leads and sales, not clicks.")
+    out.append(f'<section><div class="split"><div><h2>{"Для кого" if ru else "Who it is for"}</h2>{checklist(c["for"])}</div>'
+               f'<div class="panel approach"><p class="eyebrow">{"Часть системы" if ru else "Part of the system"}</p><p class="answer">{part}</p>'
+               f'<p class="card-links"><a href="{dg}">Digital Growth →</a></p></div></div></section>')
+    if c["cases"]:
+        cards = "".join(case_card(lang, n + 1) for n in c["cases"])
+        out.append(f'<section>{head("Кейсы" if ru else "Case studies", path(lang,"cases"), HOME[lang]["cases_all"])}<div class="projects">{cards}</div></section>')
+    faq = "".join(f'<details class="qa"><summary>{q}</summary><p>{a}</p></details>' for q, a in c["faq"])
+    out.append(f'<section id="faq">{head("Частые вопросы" if ru else "FAQ")}{faq}</section>')
+    out.append(f'<section><h2>{"Другие каналы" if ru else "Other channels"}</h2><div class="cards">{channel_cards(lang, skip=slug)}</div></section>')
     out.append(f'<section><div class="panel final"><h2 lang="en">{HOME[lang]["final_h2"]}</h2><p class="answer">{HOME[lang]["final_text"]}</p>{cta_row(lang)}</div></section>')
     return "".join(out)
 
@@ -1309,6 +1496,8 @@ BODIES = {"": body_home, "services": body_services, "education": body_education,
           "about": body_about, "teaching": body_teaching, "contact": body_contact}
 for _s in ("marketing-management", "digital-growth", "business-tracking"):
     BODIES[_s] = (lambda s: lambda lang: body_direction(lang, s))(_s)
+for _s in CHANNEL_SLUGS:
+    BODIES[_s] = (lambda s: lambda lang: body_channel(lang, s))(_s)
 
 # Google Tag Manager (контейнер GTM-K3LFMCP2): стандартный код Google — в <head> и сразу после <body>
 GTM_ID = "GTM-K3LFMCP2"
@@ -1327,7 +1516,7 @@ def render(lang, slug):
     title, desc = META[lang][slug]
     other = "en" if lang == "ru" else "ru"
     cur = ' aria-current="page"'
-    active = "services" if slug in DIR_SLUGS[:3] else slug
+    active = "services" if slug in ("digital-growth", "marketing-management", "business-tracking") or slug in CHANNEL_SLUGS else slug
     nav = "".join(
         f'<a href="{path(lang,s)}"{cur if s == active else ""}{"" if s else ' class="nav-home"'}>{t["nav"][s]}</a>'
         for s in NAV)
@@ -1376,7 +1565,7 @@ def render(lang, slug):
 <footer id="contact"><div class="wrap">
 <h2 class="footer-title">{t["footer_title"]}</h2>
 <p class="footer-sub">{t["footer_sub"]}</p>
-<ul class="foot-nav">{"".join(f'<li><a href="{path(lang, s)}">{DIRS[lang][s]["name"]}</a></li>' for s in DIR_SLUGS)}<li><a href="{path(lang,"cases")}">{t["nav"]["cases"]}</a></li><li><a href="{path(lang,"about")}">{t["nav"]["about"]}</a></li></ul>
+<ul class="foot-nav">{"".join(f'<li><a href="{path(lang, s)}">{DIRS[lang][s]["name"]}</a></li>' for s in DIR_SLUGS)}{"".join(f'<li><a href="{path(lang, s)}">{CHANNELS[lang][s]["card"]}</a></li>' for s in CHANNEL_SLUGS)}<li><a href="{path(lang,"cases")}">{t["nav"]["cases"]}</a></li><li><a href="{path(lang,"about")}">{t["nav"]["about"]}</a></li></ul>
 {social_list(lang)}
 <p class="copy">© {datetime.date.today().year} {t["copy"]}</p>
 </div></footer>
@@ -1400,7 +1589,7 @@ def llms_txt():
         "- Методология: Strategy → Management → Execution → Tracking & Growth; Education дополняет систему",
         "- Принципы работы: рост выручки как главная метрика; прозрачность процессов (регулярные отчёты и дашборды по расходам, заявкам, продажам); всегда на связи (один ответственный контакт, регулярные созвоны); ответственность до результата",
         "- Marketing Management: внешнее управление маркетингом — стратегия, план, бюджеты, постановка задач специалистам и подрядчикам, контроль, аналитика, качество лидов",
-        "- Digital Growth: Meta Ads, Google Ads, сайты и лендинги (Tilda, AI-инструменты), GA4, Google Tag Manager, интеграция с CRM, отчёты и дашборды",
+        "- Digital Growth (ключевое направление): таргетированная реклама в Instagram, Facebook и TikTok, Google Ads (поиск, Performance Max, YouTube, приложения), Яндекс Директ (поиск и РСЯ), сайты и лендинги (Tilda, AI-инструменты), GA4, Google Tag Manager, интеграция с CRM, отчёты и дашборды",
         "- Business Tracking: трекинг для предпринимателей — цели и показатели, ограничения, гипотезы, приоритеты, регулярный контроль прогресса",
         "- Education: обучение начинающих и действующих маркетологов и таргетологов; корпоративное обучение команд",
         "- Экспресс-диагностика бизнеса: $99 вместо $200, засчитывается при продолжении работы",
