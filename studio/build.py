@@ -509,7 +509,7 @@ DIRS = {
    "why": ("В Marketing Management мы управляем маркетингом компании. В трекинге работаем с предпринимателем над бизнесом в целом: "
            "целями, показателями, ограничениями и управленческими решениями. Трекер не выполняет работу за команду — он помогает выбрать приоритеты и удерживать фокус."),
    "format": "Трекшн-сессии раз в одну-две недели, трекшн-карта, контроль показателей между сессиями.",
-   "exp": "Основатель Revanite — трекер стартапов в Astana Hub, Almaty Hub, Terricon Valley, NURIS и IT Park, линейный трекер акселератора AIpreneurs.",
+   "exp": "Основатель Revanite — трекер стартапов в Astana Hub, Almaty Hub, Terricon Valley, NURIS и IT Park, линейный трекер акселератора AIpreneurs. Прошёл Школу трекеров IT-проектов Terricon Valley и тренинг для трекеров Center AT (2025).",
    "cases": [], "diag": False,
   },
   "education": {
@@ -578,7 +578,7 @@ DIRS = {
    "why": ("In Marketing Management we manage the company's marketing. In tracking we work with the entrepreneur on the business as a whole: "
            "goals, metrics, constraints and management decisions. A tracker does not do the work for the team — a tracker helps choose priorities and keep focus."),
    "format": "Traction sessions every one to two weeks, a traction map, metric reviews between sessions.",
-   "exp": "The founder of Revanite is a startup tracker at Astana Hub, Almaty Hub, Terricon Valley, NURIS and IT Park and a line tracker at the AIpreneurs accelerator.",
+   "exp": "The founder of Revanite is a startup tracker at Astana Hub, Almaty Hub, Terricon Valley, NURIS and IT Park and a line tracker at the AIpreneurs accelerator. He completed the Terricon Valley IT Project Trackers School and the Center AT training for trackers (2025).",
    "cases": [], "diag": False,
   },
   "education": {
@@ -926,6 +926,9 @@ def person(lang):
         "knowsAbout": KNOWS[lang],
         "knowsLanguage": ["ru", "en"],
         "award": [f"{org}: {text.split('. ')[0]} ({year})" for year, org, text, img in AWARDS[lang]],
+        "hasCredential": [{"@type": "EducationalOccupationalCredential", "name": title, "credentialCategory": "certificate",
+                           "recognizedBy": {"@type": "Organization", "name": org}, "description": text}
+                          for when, title, org, text, img, w, h in CERTS[lang]],
         "sameAs": SAME_AS,
     }
     if PHOTO:
@@ -1204,6 +1207,13 @@ details summary::-webkit-details-marker{display:none}
  .principles{grid-template-columns:repeat(2,1fr)}
  .step:nth-child(2)::after{display:none}
 }
+.certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cert{display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--surface)}
+.cert img{display:block;width:100%;height:240px;object-fit:contain;background:#fff;border-radius:8px;margin-bottom:8px}
+.cert .tag{color:var(--accent);font-size:13px}
+.cert h3{font-size:19px;margin:0}
+.cert .org{color:var(--text);font-size:15px}
+.cert p{color:var(--muted);font-size:15px}
 .award{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:32px;align-items:center}
 .award img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 .award .tag{color:var(--accent);font-size:13px;display:block;margin-bottom:8px}
@@ -1212,6 +1222,7 @@ details summary::-webkit-details-marker{display:none}
 .award-link a{color:var(--accent);text-decoration:none;font-weight:600;font-size:15px}
 @media (max-width:760px){
  .award{grid-template-columns:1fr;gap:20px}
+ .certs{grid-template-columns:1fr}
  body{font-size:16px}
  .bar{gap:8px}.brand span{display:none}
  nav{display:none}
@@ -1462,6 +1473,20 @@ def body_cases(lang):
     return "".join(out)
 
 # Благодарности и выступления (по документам и афишам из папки Руслана на Google Диске)
+CERTS = {
+ "ru": [("Июль 2025", "Школа трекеров IT-проектов", "Terricon Valley · Digital Department of Karaganda Region",
+         "Завершил обучение и выполнил все квалификационные требования программы. 7–27 июля 2025.",
+         "/assets/awards/terricon-trackers-2025.jpg", 1000, 707),
+        ("Март 2025", "Тренинг для трекеров", "Center AT",
+         "Сертификат № 19 о прохождении тренинга для трекеров. 1–2 марта 2025, Алматы.",
+         "/assets/awards/center-at-trackers-2025.jpg", 707, 1000)],
+ "en": [("July 2025", "IT Project Trackers School", "Terricon Valley · Digital Department of Karaganda Region",
+         "Completed the program and met all of its qualification requirements. July 7–27, 2025.",
+         "/assets/awards/terricon-trackers-2025.jpg", 1000, 707),
+        ("March 2025", "Training for trackers", "Center AT",
+         "Certificate No. 19 for completing the training for trackers. March 1–2, 2025, Almaty.",
+         "/assets/awards/center-at-trackers-2025.jpg", 707, 1000)],
+}
 AWARDS = {
  "ru": [("2026", "Министерство искусственного интеллекта и цифрового развития Республики Казахстан",
          "Благодарственное письмо за вклад в организацию мероприятий «AI MONTH» в рамках Года цифровизации и искусственного интеллекта. Подписано заместителем Премьер-Министра — министром искусственного интеллекта и цифрового развития Ж. Мадиевым.",
@@ -1485,6 +1510,7 @@ TALKS = {
         ("", "TEW Business School", "Speaker at an open training")],
 }
 AWARDS_H = {"ru": ("Благодарности", "Выступления", "Открыть письмо"), "en": ("Recognition", "Talks", "Open the letter")}
+CERTS_H = {"ru": "Сертификаты", "en": "Certificates"}
 
 def awards_block(lang):
     h_aw, h_talks, open_l = AWARDS_H[lang]
@@ -1492,7 +1518,11 @@ def awards_block(lang):
                  f'<div><span class="tag">{year}</span><h3>{org}</h3><p>{text}</p><p class="award-link"><a href="{img}" target="_blank" rel="noopener">{open_l} →</a></p></div></article>'
                  for year, org, text, img in AWARDS[lang])
     talks = "".join(f'<li><span class="when">{when}</span><div><h3>{org}</h3><p>{topic}</p></div></li>' for when, org, topic in TALKS[lang])
-    return (f'<section id="recognition"><h2>{h_aw}</h2>{aw}</section>'
+    certs = "".join(f'<article class="cert"><a href="{img}" target="_blank" rel="noopener"><img src="{img}" alt="{title} — {org}" width="{w}" height="{h}" loading="lazy"></a>'
+                    f'<span class="tag">{when}</span><h3>{title}</h3><p class="org">{org}</p><p>{text}</p></article>'
+                    for when, title, org, text, img, w, h in CERTS[lang])
+    return (f'<section id="certificates"><h2>{CERTS_H[lang]}</h2><div class="certs">{certs}</div></section>'
+            f'<section id="recognition"><h2>{h_aw}</h2>{aw}</section>'
             f'<section id="talks"><h2>{h_talks}</h2><ul class="rows">{talks}</ul></section>')
 
 def body_about(lang):
@@ -1637,6 +1667,7 @@ def llms_txt():
         "- Education: обучение начинающих и действующих маркетологов и таргетологов; корпоративное обучение команд",
         "- Экспресс-диагностика бизнеса: $99 вместо $200, засчитывается при продолжении работы",
         f"- Основатель: {ru['summary']}",
+        "- Сертификаты: Школа трекеров IT-проектов — Terricon Valley и Digital Department of Karaganda Region (7–27 июля 2025, все квалификационные требования выполнены); тренинг для трекеров — Center AT, сертификат № 19 (1–2 марта 2025, Алматы)",
         "- Благодарности: благодарственное письмо Министерства искусственного интеллекта и цифрового развития РК за вклад в организацию «AI MONTH» (2026), подписано заместителем Премьер-Министра — министром Ж. Мадиевым",
         "- Выступления: Almaty Hub Incubation — воркшоп по go-to-market (октябрь 2026); Qamalladin University — разбор «Новый маркетинг на 2025 год» (февраль 2025); Decentrathon / Astana Hub — лекция «Маркетинг будущего: ИИ в действии» (октябрь 2024); NURIS / Nazarbayev University — гостевая лекция «Основы маркетинга» (август 2024); Astana Hub Sales Bootcamp — эксперт; TEW Business School — спикер открытого тренинга",
         "- Опыт основателя: re:Kassa (CMO, до 2026), Home Credit Bank (руководитель digital-маркетинга), Halyk Insurance (директор по продукту), Alfa Bank (тимлид маркетинга сегмента малого бизнеса), BI GROUP (менеджер маркетинговых проектов), Samsung Kazakhstan (запуск онлайн-магазина)",
