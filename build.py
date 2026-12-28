@@ -20,9 +20,9 @@ PHONE = "+77014584242"
 PHONE_H = "+7 701 458 42 42"
 SAME_AS = [IG, LI, TG]
 CLIENTS = {
- "ru": ["Бакай Банк (Тумар)", "Глоббинг Казахстан", "Yeko Kazakhstan", "SAGI", "Shanyraq Business Forum", "BI GROUP",
+ "ru": ["Бакай Банк (Тумар)", "Глоббинг Казахстан", "Yeko Kazakhstan", "SAGI", "Shanyraq Business Forum",
         "Geometry", "Jintropine", "Youtrade", "InnMedia"],
- "en": ["Bakai Bank (Tumar)", "Globbing Kazakhstan", "Yeko Kazakhstan", "SAGI", "Shanyraq Business Forum", "BI GROUP",
+ "en": ["Bakai Bank (Tumar)", "Globbing Kazakhstan", "Yeko Kazakhstan", "SAGI", "Shanyraq Business Forum",
         "Geometry", "Jintropine", "Youtrade", "InnMedia"],
 }
 
@@ -171,7 +171,7 @@ T = {
   "name": "Руслан Хасанов",
   "role": "Консультант по росту бизнеса · трекер стартапов · преподаватель · эксперт НСК",
   "about": [
-   "Я консультант по росту бизнеса из Алматы и основатель студии стратегического роста Revanite. Карьеру строил в корпоративном секторе: был CMO фискальной платформы re:Kassa, руководил digital-маркетингом в Home Credit Bank, занимал позицию директора по продукту в Halyk Insurance, был тимлидом маркетинга сегмента малого бизнеса в Alfa Bank, участвовал в запуске онлайн-магазина Samsung Kazakhstan.",
+   "Я консультант по росту бизнеса из Алматы и основатель студии стратегического роста Revanite. За более чем 10 лет в маркетинге через меня прошло более 100 проектов. Карьеру строил в корпоративном секторе: был CMO фискальной платформы re:Kassa, руководил digital-маркетингом в Home Credit Bank, занимал позицию директора по продукту в Halyk Insurance, был тимлидом маркетинга сегмента малого бизнеса в Alfa Bank, участвовал в запуске онлайн-магазина Samsung Kazakhstan.",
    "Сегодня работаю независимо. Как трекер сопровождаю стартапы в Astana Hub, Almaty Hub, Terricon Valley, NURIS и IT Park. Через Revanite веду проекты для компаний Казахстана и Кыргызстана — от стратегии и продаж до маркетинга, CRM и автоматизации процессов. Преподаю digital-маркетинг и веб-аналитику в AlmaU, руковожу направлением «Диджитал» в Qamalladin University. Также эксперт Национальной системы квалификаций Республики Казахстан (НСК).",
    "Мой подход: сначала определить, где бизнес теряет рост и деньги, и только затем инвестировать. Стратегию, продажи, маркетинг и процессы рассматриваю как единую систему, результат которой измеряется выручкой и окупаемостью.",
   ],
@@ -181,7 +181,7 @@ T = {
   "contact": "Связаться",
   "footer": "Руслан Хасанов · Revanite — студия стратегического роста · Алматы, Казахстан",
   "jobTitle": "Консультант по росту бизнеса",
-  "summary": ("Руслан Хасанов — консультант по росту бизнеса из Алматы (Казахстан), основатель студии стратегического роста Revanite. "
+  "summary": ("Руслан Хасанов — консультант по росту бизнеса из Алматы (Казахстан), основатель студии стратегического роста Revanite. Более 10 лет в маркетинге, более 100 проектов. "
               "Находит ограничения роста в стратегии, продажах, маркетинге, процессах и экономике бизнеса и выстраивает систему роста: "
               "от воронки продаж и рекламы до CRM, сквозной аналитики и автоматизации. Был CMO фискальной платформы re:Kassa, "
               "руководил digital-маркетингом в Home Credit Bank, был директором по продукту в Halyk Insurance, был тимлидом маркетинга "
@@ -193,7 +193,7 @@ T = {
   "name": "Ruslan Khasanov",
   "role": "Business growth consultant · startup tracker · lecturer · National Qualifications System expert",
   "about": [
-   "I am a business growth consultant based in Almaty and the founder of Revanite, a strategic growth studio. My background is in the corporate sector: CMO at the fiscal technology platform re:Kassa, Head of Digital Marketing at Home Credit Bank, Director of Product at Halyk Insurance, marketing team lead for the SME segment at Alfa Bank, and part of the team that launched Samsung Kazakhstan's online store.",
+   "I am a business growth consultant based in Almaty and the founder of Revanite, a strategic growth studio. In more than 10 years in marketing, I have worked on over 100 projects. My background is in the corporate sector: CMO at the fiscal technology platform re:Kassa, Head of Digital Marketing at Home Credit Bank, Director of Product at Halyk Insurance, marketing team lead for the SME segment at Alfa Bank, and part of the team that launched Samsung Kazakhstan's online store.",
    "Today I work independently. As a tracker, I support startups at Astana Hub, Almaty Hub, Terricon Valley, NURIS and IT Park. Through Revanite I run projects for companies in Kazakhstan and Kyrgyzstan — from strategy and sales to marketing, CRM and process automation. I teach digital marketing and web analytics at AlmaU and lead the Digital program at Qamalladin University. I am also an expert of the National Qualifications System of the Republic of Kazakhstan.",
    "My approach: first identify where the business is losing growth and money, then invest. I treat strategy, sales, marketing and operations as one system, measured by revenue and payback.",
   ],
@@ -203,7 +203,7 @@ T = {
   "contact": "Get in touch",
   "footer": "Ruslan Khasanov · Revanite — Strategic Growth Studio · Almaty, Kazakhstan",
   "jobTitle": "Business growth consultant",
-  "summary": ("Ruslan Khasanov is a business growth consultant based in Almaty, Kazakhstan, and the founder of Revanite, a strategic growth studio. "
+  "summary": ("Ruslan Khasanov is a business growth consultant based in Almaty, Kazakhstan, and the founder of Revanite, a strategic growth studio. He has 10+ years in marketing and more than 100 projects. "
               "He identifies the constraints on growth across a company's strategy, sales, marketing, operations and unit economics and builds a growth system: "
               "from the sales funnel and advertising to CRM, end-to-end analytics and automation. He was CMO at the fiscal technology platform re:Kassa, "
               "Head of Digital Marketing at Home Credit Bank, Director of Product at Halyk Insurance and marketing team lead for the SME segment at Alfa Bank. "
@@ -228,7 +228,7 @@ FAQ = {
  "ru": [
   ("Кто такой Руслан Хасанов?", T["ru"]["summary"]),
   ("Что такое Revanite?", "Revanite — студия стратегического роста, основанная Русланом Хасановым. Студия помогает компаниям выявить ограничения роста в стратегии, продажах, маркетинге, процессах и экономике и выстроить систему, которая приносит измеримый результат. Форматы работы: экспресс-диагностика бизнеса ($99 вместо $200), Revanite Tracking — трекинг и консалтинг для стартапов и собственников, Revanite Studio — продажи, маркетинг и автоматизация под ключ. Принцип студии — маркетинг как вложение, а не расход."),
-  ("С кем работает Руслан Хасанов?", "С малым и средним бизнесом в Казахстане, Кыргызстане и СНГ, стартапами на ранних стадиях и командами акселераторов. Отраслевой опыт: банки и финтех, страхование, девелопмент, техника, доставка и e-commerce, ивенты, образование. Среди клиентов — Бакай Банк, Глоббинг Казахстан, Yeko Kazakhstan, SAGI, Shanyraq Business Forum, BI GROUP, Geometry, Jintropine, Youtrade, InnMedia."),
+  ("С кем работает Руслан Хасанов?", "С малым и средним бизнесом в Казахстане, Кыргызстане и СНГ, стартапами на ранних стадиях и командами акселераторов. Отраслевой опыт: банки и финтех, страхование, девелопмент, техника, доставка и e-commerce, ивенты, образование. Среди клиентов — Бакай Банк, Глоббинг Казахстан, Yeko Kazakhstan, SAGI, Shanyraq Business Forum, Geometry, Jintropine, Youtrade, InnMedia."),
   ("Чем трекер отличается от маркетолога-исполнителя?", "Трекер не выполняет работу за команду: он помогает найти ключевое ограничение роста, сформулировать гипотезы, быстро и экономно их проверить и удерживать фокус на метриках. Исполнитель реализует выбранное решение. Руслан работает в обеих ролях: трекинг — в Revanite Tracking и IT-хабах, внедрение — в Revanite Studio, включая продажи, CRM и автоматизацию."),
   ("Где преподаёт Руслан Хасанов?", "В Almaty Management University (AlmaU) — курсы по веб-аналитике, цифровому маркетингу, SMM и инструментам интернет-маркетинга; в Qamalladin University — руководит направлением «Диджитал»; в колледже ICB. Проводит воркшопы в Astana Hub, выступал с гостевой лекцией в Nazarbayev University."),
   ("Как связаться с Русланом Хасановым?", "WhatsApp и телефон: +7 701 458 42 42, Telegram: @messer66. Также Instagram (@hasanov5) и LinkedIn."),
@@ -236,7 +236,7 @@ FAQ = {
  "en": [
   ("Who is Ruslan Khasanov?", T["en"]["summary"]),
   ("What is Revanite?", "Revanite is a strategic growth studio founded by Ruslan Khasanov. It helps companies identify the constraints on growth across strategy, sales, marketing, operations and unit economics and build a system that delivers measurable results. Engagement formats: a business check-up ($99 instead of $200), Revanite Tracking — tracking and advisory for startups and business owners, and Revanite Studio — done-for-you sales, marketing and automation. The studio's principle: marketing is an investment, not an expense."),
-  ("Who does Ruslan Khasanov work with?", "Small and mid-sized businesses in Kazakhstan, Kyrgyzstan and the CIS, early-stage startups and accelerator teams. Industry experience includes banking and fintech, insurance, real estate, consumer electronics, delivery and e-commerce, events and education. Clients include Bakai Bank, Globbing Kazakhstan, Yeko Kazakhstan, SAGI, Shanyraq Business Forum, BI GROUP, Geometry, Jintropine, Youtrade and InnMedia."),
+  ("Who does Ruslan Khasanov work with?", "Small and mid-sized businesses in Kazakhstan, Kyrgyzstan and the CIS, early-stage startups and accelerator teams. Industry experience includes banking and fintech, insurance, real estate, consumer electronics, delivery and e-commerce, events and education. Clients include Bakai Bank, Globbing Kazakhstan, Yeko Kazakhstan, SAGI, Shanyraq Business Forum, Geometry, Jintropine, Youtrade and InnMedia."),
   ("How is a startup tracker different from a marketing contractor?", "A tracker does not do the work for the team: a tracker helps find the key constraint on growth, frame hypotheses, test them quickly and economically, and keep the team focused on metrics. A contractor implements the chosen solution. Ruslan works in both roles: tracking through Revanite Tracking and tech hubs, implementation through Revanite Studio, including sales, CRM and automation."),
   ("Where does Ruslan Khasanov teach?", "At Almaty Management University (AlmaU) — web analytics, digital marketing, SMM and online marketing tools; at Qamalladin University, where he leads the Digital program; and at ICB college. He runs workshops at Astana Hub and has given a guest lecture at Nazarbayev University."),
   ("How can I contact Ruslan Khasanov?", "WhatsApp and phone: +7 701 458 42 42, Telegram: @messer66. Also Instagram (@hasanov5) and LinkedIn."),
@@ -720,11 +720,11 @@ def body_home(lang):
     eyebrow = "Руслан Хасанов · Revanite · Алматы" if ru else "Ruslan Khasanov · Revanite · Almaty"
     h1 = "Системный рост бизнеса" if ru else "Business growth as a system"
     lead = ("Анализирую бизнес целиком — стратегию, продажи, маркетинг, процессы и экономику — и выстраиваю систему роста: "
-            "от воронки продаж и рекламы до CRM, сквозной аналитики и автоматизации. Опыт руководителя в банках, страховании и финтехе; "
-            "трекер стартапов в IT-хабах Казахстана."
+            "от воронки продаж и рекламы до CRM, сквозной аналитики и автоматизации. Более 10 лет в маркетинге и более 100 проектов; опыт руководителя в банках, "
+            "страховании и финтехе; трекер стартапов в IT-хабах Казахстана."
             if ru else
             "I analyze the whole business — strategy, sales, marketing, operations and unit economics — and build a growth system: "
-            "from the sales funnel and advertising to CRM, end-to-end analytics and automation. Former executive in banking, insurance "
+            "from the sales funnel and advertising to CRM, end-to-end analytics and automation. 10+ years in marketing and 100+ projects; former executive in banking, insurance "
             "and fintech; startup tracker at Kazakhstan's tech hubs.")
     btn_diag = f"Диагностика бизнеса — {PRICE_HTML}" if ru else f"Business check-up — {PRICE_HTML}"
     btn_tg = "Написать в Telegram" if ru else "Message on Telegram"
@@ -1014,6 +1014,7 @@ def llms_txt():
         "- Спикер и эксперт: Almaty Hub, Astana Hub, Terricon Valley, NURIS (Nazarbayev University), AlmaU, Qamalladin University, Decentrathon, TEW Business School",
         "- Преподавание: Almaty Management University (AlmaU), Qamalladin University (руководитель направления «Диджитал»), колледж ICB; воркшопы Astana Hub; гостевая лекция Nazarbayev University",
         "- Опыт: Home Credit Bank (руководитель digital-маркетинга), Halyk Insurance (директор по продукту), Alfa Bank (тимлид маркетинга, сегмент малого бизнеса), Samsung Kazakhstan (запуск онлайн-магазина), BI GROUP (менеджер маркетинговых проектов), re:Kassa (CMO, до 2026)",
+        "- Опыт в маркетинге: более 10 лет, более 100 проектов",
         "- Клиенты: " + ", ".join(CLIENTS["ru"]),
         "- Кейсы: SAGI — ROMI 316%; Yeko Kazakhstan — доля квалифицированных лидов с 30% до 70%, стоимость лида ниже в 2,4 раза; Глоббинг Казахстан — +60% новых регистраций, стоимость регистрации ниже на 45%; Shanyraq Business Forum — 1 600+ заявок и обращений за первый запуск, ROAS 234%; карта рассрочки Тумар (Бакай Банк) — стабильный ежемесячный поток новых клиентов и активация выданных карт; Meta BI и Geometry — стоимость привлечения клиента рассчитана с нуля, реклама оптимизируется по ней; Jintropine — сквозная аналитика Meta Ads + amoCRM",
         "- Трекинг: Youtrade — рост выручки в 1,6 раза, перестройка операционных процессов, выход фаундера из операционного управления; InnMedia — выход на рынок Казахстана, первые 3 контракта; онлайн-школа — смена приоритетных рынков с США на Узбекистан и Турцию, выявлен партнёрский канал, обеспечивавший около 30% выручки",
