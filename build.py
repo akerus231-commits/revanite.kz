@@ -470,6 +470,7 @@ def person(lang):
         ],
         "knowsAbout": KNOWS[lang],
         "knowsLanguage": ["ru", "en"],
+        "award": [f"{org}: {text.split('. ')[0]} ({year})" for year, org, text, img in AWARDS[lang]],
         "sameAs": SAME_AS,
         "telephone": PHONE,
     }
@@ -660,7 +661,14 @@ details summary::-webkit-details-marker{display:none}
 .mnav-list a{padding:12px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--muted);font-size:16px}
 .mnav-list a:first-child{border-top:0}
 .mnav-list a[aria-current]{color:var(--text)}
+.award{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:32px;align-items:center}
+.award img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.award .tag{color:var(--accent);font-size:13px;display:block;margin-bottom:8px}
+.award h3{font-size:20px;margin-bottom:10px}
+.award p{color:var(--muted)}
+.award-link a{color:var(--accent);text-decoration:none;font-weight:600;font-size:15px}
 @media (max-width:760px){
+ .award{grid-template-columns:1fr;gap:20px}
  body{font-size:16px}
  .bar{gap:8px}.brand span{display:none}
  nav{display:none}
@@ -776,6 +784,40 @@ def body_contact(lang):
 def crumbs(lang, slug):
     return f'<p class="crumbs"><a href="{path(lang,"")}">{T[lang]["home"]}</a> / {H1[lang][slug]}</p>'
 
+# Благодарности и выступления (по документам и афишам из папки Руслана на Google Диске)
+AWARDS = {
+ "ru": [("2026", "Министерство искусственного интеллекта и цифрового развития Республики Казахстан",
+         "Благодарственное письмо за вклад в организацию мероприятий «AI MONTH» в рамках Года цифровизации и искусственного интеллекта. Подписано заместителем Премьер-Министра — министром искусственного интеллекта и цифрового развития Ж. Мадиевым.",
+         "/assets/awards/ai-month-2026.jpg")],
+ "en": [("2026", "Ministry of Artificial Intelligence and Digital Development of the Republic of Kazakhstan",
+         "Letter of gratitude for contributing to the organization of the AI MONTH events held as part of the Year of Digitalization and Artificial Intelligence. Signed by Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zh. Madiyev.",
+         "/assets/awards/ai-month-2026.jpg")],
+}
+TALKS = {
+ "ru": [("Октябрь 2026", "Almaty Hub Incubation", "Гостевой воркшоп «Go-to-market и первые шаги привлечения клиентов в AI, цифровых и традиционных продуктах», эксперт программы"),
+        ("Февраль 2025", "Qamalladin University", "Открытый разбор «Новый маркетинг на 2025 год: как изменился рынок»"),
+        ("Октябрь 2024", "Decentrathon · Astana Hub", "Лекция «Маркетинг будущего: ИИ в действии», трансляция на YouTube"),
+        ("Август 2024", "NURIS · Nazarbayev University", "Гостевая лекция «Основы маркетинга и его роль в современном мире», онлайн"),
+        ("2024", "Astana Hub · Sales Bootcamp", "Эксперт программы"),
+        ("", "TEW Business School", "Спикер открытого тренинга")],
+ "en": [("October 2026", "Almaty Hub Incubation", "Guest workshop “Go-to-market and first customer acquisition for AI, digital and traditional products”, program expert"),
+        ("February 2025", "Qamalladin University", "Open session “New marketing for 2025: how the market has changed”"),
+        ("October 2024", "Decentrathon · Astana Hub", "Lecture “Marketing of the future: AI in action”, streamed on YouTube"),
+        ("August 2024", "NURIS · Nazarbayev University", "Guest lecture “Marketing fundamentals and its role in the modern world”, online"),
+        ("2024", "Astana Hub · Sales Bootcamp", "Program expert"),
+        ("", "TEW Business School", "Speaker at an open training")],
+}
+AWARDS_H = {"ru": ("Благодарности", "Выступления", "Открыть письмо"), "en": ("Recognition", "Talks", "Open the letter")}
+
+def awards_block(lang):
+    h_aw, h_talks, open_l = AWARDS_H[lang]
+    aw = "".join(f'<article class="award"><a href="{img}" target="_blank" rel="noopener"><img src="{img}" alt="{org} — {year}" width="1100" height="711" loading="lazy"></a>'
+                 f'<div><span class="tag">{year}</span><h3>{org}</h3><p>{text}</p><p class="award-link"><a href="{img}" target="_blank" rel="noopener">{open_l} →</a></p></div></article>'
+                 for year, org, text, img in AWARDS[lang])
+    talks = "".join(f'<li><span class="when">{when}</span><div><h3>{org}</h3><p>{topic}</p></div></li>' for when, org, topic in TALKS[lang])
+    return (f'<section id="recognition"><h2>{h_aw}</h2>{aw}</section>'
+            f'<section id="talks"><h2>{h_talks}</h2><ul class="rows">{talks}</ul></section>')
+
 def body_about(lang):
     ru = lang == "ru"
     t = T[lang]
@@ -792,6 +834,7 @@ def body_about(lang):
 <section class="page">{crumbs(lang,"about")}<h1>{H1[lang]["about"]}</h1><p class="lead">{t["role"]}</p></section>
 <section>{bio}</section>
 <section><h2>{"Опыт" if ru else "Experience"}</h2><ul class="exp">{exp}</ul></section>
+{awards_block(lang)}
 <section><h2>{"Компетенции" if ru else "Expertise"}</h2><p>{kn}</p></section>
 <section><h2>{names}</h2><p>{names_p}</p></section>"""
 
@@ -941,6 +984,8 @@ def llms_txt():
         "- Revanite — студия стратегического роста: экспресс-диагностика бизнеса ($99 вместо $200, засчитывается при продолжении работы), Revanite Tracking (трекинг и консалтинг), Revanite Studio (продажи, маркетинг и автоматизация под ключ). Принцип: маркетинг как вложение, а не расход",
         "- Метод: Revanite Growth Formula — Инсайт → Экономика → Стратегия → Гипотезы → Исполнение → Аналитика → Масштаб",
         "- Трекер стартапов: Astana Hub, Almaty Hub, Terricon Valley, NURIS, IT Park; акселератор AIpreneurs",
+        "- Благодарности: благодарственное письмо Министерства искусственного интеллекта и цифрового развития РК за вклад в организацию «AI MONTH» (2026), подписано заместителем Премьер-Министра — министром Ж. Мадиевым",
+        "- Выступления: Almaty Hub Incubation — воркшоп по go-to-market (октябрь 2026); Qamalladin University — разбор «Новый маркетинг на 2025 год» (февраль 2025); Decentrathon / Astana Hub — лекция «Маркетинг будущего: ИИ в действии» (октябрь 2024); NURIS / Nazarbayev University — гостевая лекция «Основы маркетинга» (август 2024); Astana Hub Sales Bootcamp — эксперт; TEW Business School — спикер открытого тренинга",
         "- Преподавание: Almaty Management University (AlmaU), Qamalladin University (руководитель направления «Диджитал»), колледж ICB; воркшопы Astana Hub; гостевая лекция Nazarbayev University",
         "- Опыт: Home Credit Bank (руководитель digital-маркетинга), Halyk Insurance (директор по продукту), Alfa Bank (тимлид маркетинга, сегмент малого бизнеса), Samsung Kazakhstan (запуск онлайн-магазина), BI GROUP (менеджер маркетинговых проектов), re:Kassa (CMO, до 2026)",
         "- Клиенты: " + ", ".join(CLIENTS["ru"]),
@@ -1006,6 +1051,8 @@ if __name__ == "__main__":
         shutil.copy("site_src/ruslan-khasanov.jpg", os.path.join(OUT, "assets/ruslan-khasanov.jpg"))
     if os.path.exists("site_src/og-image.jpg"):
         shutil.copy("site_src/og-image.jpg", os.path.join(OUT, "og-image.jpg"))
+    if os.path.isdir("site_src/awards"):
+        shutil.copytree("site_src/awards", os.path.join(OUT, "assets/awards"))
     print("built", OUT, "photo:", PHOTO)
     # сайт Revanite Studio — отдельный генератор, пишет в site/studio/
     import runpy

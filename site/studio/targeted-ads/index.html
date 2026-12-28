@@ -232,7 +232,14 @@ details summary::-webkit-details-marker{display:none}
  .principles{grid-template-columns:repeat(2,1fr)}
  .step:nth-child(2)::after{display:none}
 }
+.award{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:32px;align-items:center}
+.award img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.award .tag{color:var(--accent);font-size:13px;display:block;margin-bottom:8px}
+.award h3{font-size:20px;margin-bottom:10px}
+.award p{color:var(--muted)}
+.award-link a{color:var(--accent);text-decoration:none;font-weight:600;font-size:15px}
 @media (max-width:760px){
+ .award{grid-template-columns:1fr;gap:20px}
  body{font-size:16px}
  .bar{gap:8px}.brand span{display:none}
  nav{display:none}
@@ -367,6 +374,9 @@ details summary::-webkit-details-marker{display:none}
    "knowsLanguage": [
     "ru",
     "en"
+   ],
+   "award": [
+    "Министерство искусственного интеллекта и цифрового развития Республики Казахстан: Благодарственное письмо за вклад в организацию мероприятий «AI MONTH» в рамках Года цифровизации и искусственного интеллекта (2026)"
    ],
    "sameAs": [
     "https://www.instagram.com/hasanov5/",
