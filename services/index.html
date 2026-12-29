@@ -50,6 +50,8 @@ h3{font-size:19px;line-height:1.35;font-weight:600;margin-bottom:8px}
 p+p{margin-top:14px}
 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .lead{font-size:clamp(19px,2.3vw,23px);color:var(--muted);max-width:700px;margin-top:22px}
+.proof{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.proof li{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;font-size:14px;color:var(--text)}
 .hero{padding:104px 0 56px}
 .hero h1{font-size:clamp(46px,8.4vw,92px);line-height:1;letter-spacing:-.035em;background:linear-gradient(180deg,#fff 30%,#AEB9CF);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.06em}
 .hero-grid{display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center}
@@ -259,7 +261,7 @@ details summary::-webkit-details-marker{display:none}
     "en"
    ],
    "award": [
-    "Министерство искусственного интеллекта и цифрового развития Республики Казахстан: Благодарственное письмо за вклад в организацию мероприятий «AI MONTH» в рамках Года цифровизации и искусственного интеллекта (2026)"
+    "Министерство искусственного интеллекта и цифрового развития Республики Казахстан: Благодарственное письмо за вклад в организацию «AI MONTH» — Года цифровизации и искусственного интеллекта (2026)"
    ],
    "hasCredential": [
     {
@@ -270,7 +272,7 @@ details summary::-webkit-details-marker{display:none}
       "@type": "Organization",
       "name": "Terricon Valley · Digital Department of Karaganda Region"
      },
-     "description": "Завершил обучение и выполнил все квалификационные требования программы. 7–27 июля 2025."
+     "description": "Программа пройдена, все квалификационные требования выполнены. 7–27 июля 2025."
     },
     {
      "@type": "EducationalOccupationalCredential",
@@ -280,7 +282,7 @@ details summary::-webkit-details-marker{display:none}
       "@type": "Organization",
       "name": "Center AT"
      },
-     "description": "Сертификат № 19 о прохождении тренинга для трекеров. 1–2 марта 2025, Алматы."
+     "description": "Сертификат № 19. 1–2 марта 2025, Алматы."
     }
    ],
    "sameAs": [
@@ -356,7 +358,7 @@ details summary::-webkit-details-marker{display:none}
    "about": {
     "@id": "https://revanite.kz/#person"
    },
-   "dateModified": "2026-12-28"
+   "dateModified": "2026-12-29"
   },
   {
    "@type": "BreadcrumbList",
@@ -379,7 +381,7 @@ details summary::-webkit-details-marker{display:none}
    "@type": "Service",
    "@id": "https://revanite.kz/services/#studio",
    "name": "Revanite Studio — Продажи, маркетинг и автоматизация под ключ",
-   "description": "Для малого и среднего бизнеса, которому нужен измеримый рост продаж, а не охваты. Стратегия роста и медиаплан с расчётом окупаемости; Аудит воронки и отдела продаж: этапы сделки, конверсии, коммуникации с клиентами; Оцифровка и автоматизация: CRM (amoCRM, Bitrix24), интеграции, чат-боты; Performance-маркетинг: таргет в Instagram, Facebook и TikTok, Google Ads, Яндекс Директ; Сквозная аналитика: GA4, Google Tag Manager, Яндекс Метрика, Meta Pixel и Conversions API, AppsFlyer — от рекламы до продажи в CRM; Дашборды в Looker Studio и отчётность план-факт.",
+   "description": "Для бизнеса, которому нужны продажи, а не охваты. Стратегия роста и медиаплан с расчётом окупаемости; Аудит воронки и отдела продаж: этапы, конверсии, переписки с клиентами; Оцифровка и автоматизация: CRM (amoCRM, Bitrix24), интеграции, чат-боты; Performance-маркетинг: таргет в Instagram, Facebook и TikTok, Google Ads, Яндекс Директ; Сквозная аналитика от рекламы до продажи в CRM: GA4, GTM, Яндекс Метрика, Meta Pixel и Conversions API, AppsFlyer; Дашборды в Looker Studio и отчётность план-факт.",
    "provider": {
     "@id": "https://revanite.kz/#org"
    },
@@ -392,7 +394,7 @@ details summary::-webkit-details-marker{display:none}
    "@type": "Service",
    "@id": "https://revanite.kz/services/#tracking",
    "name": "Revanite Tracking — Трекинг и стратегия",
-   "description": "Для стартапов и собственников бизнеса, чей рост вышел на плато. Диагностика ключевых ограничений роста; Проверка продуктовых, коммерческих и маркетинговых гипотез; Go-to-market, построение воронки продаж, привлечение первых клиентов; Операционные процессы и работа с фаундером: фокус, приоритеты, делегирование.",
+   "description": "Для стартапов и собственников, которые упёрлись в потолок роста. Поиск главных ограничений роста; Проверка продуктовых, коммерческих и маркетинговых гипотез; Go-to-market, построение воронки продаж, привлечение первых клиентов; Процессы и работа с фаундером: фокус, приоритеты, делегирование.",
    "provider": {
     "@id": "https://revanite.kz/#org"
    },
@@ -424,7 +426,7 @@ details summary::-webkit-details-marker{display:none}
 <a class="brand" href="/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 26V6h7.5a5 5 0 0 1 0 10H10"/><path d="M15.5 16 22 26"/><path d="M4 29 28 3" stroke="#5B82C9" stroke-width="1.2"/></svg><span>Revanite</span></a>
 <nav aria-label="Основное меню"><a href="/" class="nav-home">Главная</a><a href="/cases/">Кейсы</a><a href="/services/" aria-current="page">Услуги</a><a href="/teaching/">Преподавание</a><a href="/contact/">Контакты</a><a href="/studio/">Revanite Studio</a></nav><details class="mnav"><summary>Меню</summary><div class="mnav-list"><a href="/" class="nav-home">Главная</a><a href="/cases/">Кейсы</a><a href="/services/" aria-current="page">Услуги</a><a href="/teaching/">Преподавание</a><a href="/contact/">Контакты</a><a href="/studio/">Revanite Studio</a></div></details><a class="lang" href="/en/services/" hreflang="en" lang="en" title="English version">EN</a>
 </div></header>
-<main class="wrap"><section class="page"><p class="crumbs"><a href="/">Главная</a> / Услуги</p><h1>Услуги</h1><p class="lead">Работа начинается с экспресс-диагностики бизнеса. Далее — один из форматов: продажи, маркетинг и автоматизация под ключ, трекинг или обучение команды.</p></section><section id="diagnostics"><h2>Первый шаг: экспресс-диагностика бизнеса — <span class="price"><s>$200</s> $99</span></h2><div class="card" style="margin-top:20px"><ul><li>Доступ к данным в режиме просмотра: продажи, CRM, рекламные кабинеты, отчётность</li><li>Сессия 60 минут: ключевое ограничение роста, зоны потерь, приоритеты</li><li>Краткий план действий по итогам сессии</li><li>При продолжении работы $99 засчитываются в стоимость проекта</li></ul></div><div class="cta"><a class="btn" href="https://wa.me/77014584242" rel="noopener" target="_blank">Записаться на диагностику</a></div></section><section id="studio"><p class="eyebrow">Revanite Studio</p><h2>Продажи, маркетинг и автоматизация под ключ</h2><p>Для малого и среднего бизнеса, которому нужен измеримый рост продаж, а не охваты.</p><div class="card" style="margin-top:20px"><h3>Что входит</h3><ul><li>Стратегия роста и медиаплан с расчётом окупаемости</li><li>Аудит воронки и отдела продаж: этапы сделки, конверсии, коммуникации с клиентами</li><li>Оцифровка и автоматизация: CRM (amoCRM, Bitrix24), интеграции, чат-боты</li><li>Performance-маркетинг: таргет в Instagram, Facebook и TikTok, Google Ads, Яндекс Директ</li><li>Сквозная аналитика: GA4, Google Tag Manager, Яндекс Метрика, Meta Pixel и Conversions API, AppsFlyer — от рекламы до продажи в CRM</li><li>Дашборды в Looker Studio и отчётность план-факт</li></ul><p style="margin-top:14px"><b>Формат:</b> проектная работа или ежемесячное сопровождение с еженедельной отчётностью.</p></div></section><section id="tracking"><p class="eyebrow">Revanite Tracking</p><h2>Трекинг и стратегия</h2><p>Для стартапов и собственников бизнеса, чей рост вышел на плато.</p><div class="card" style="margin-top:20px"><h3>Что входит</h3><ul><li>Диагностика ключевых ограничений роста</li><li>Проверка продуктовых, коммерческих и маркетинговых гипотез</li><li>Go-to-market, построение воронки продаж, привлечение первых клиентов</li><li>Операционные процессы и работа с фаундером: фокус, приоритеты, делегирование</li></ul><p style="margin-top:14px"><b>Формат:</b> трекшн-сессии раз в одну-две недели, трекшн-карта, контроль метрик между сессиями.</p></div></section><section id="mentoring"><p class="eyebrow">Обучение и менторство</p><h2>Для маркетологов и команд</h2><div class="card" style="margin-top:20px"><h3>Что входит</h3><ul><li>Индивидуальная программа: digital-маркетинг, аналитика, AI-инструменты</li><li>Корпоративные воркшопы: go-to-market, лидогенерация, воронки продаж</li><li>Выступления и гостевые лекции</li></ul><p style="margin-top:14px"><b>Формат:</b> онлайн или очно в Алматы.</p></div></section><section id="process"><h2>Порядок работы</h2><ol class="steps"><li><span>Заявка в WhatsApp или Telegram: кратко о бизнесе и задаче</span></li><li><span>Экспресс-диагностика: анализ данных и определение зон потерь</span></li><li><span>Предложение: формат, объём работ и стоимость — Studio, Tracking или отдельный проект</span></li><li><span>Работа с еженедельной отчётностью по финансовым показателям, а не по кликам</span></li></ol></section></main>
+<main class="wrap"><section class="page"><p class="crumbs"><a href="/">Главная</a> / Услуги</p><h1>Услуги</h1><p class="lead">Начинаем с диагностики. Дальше — формат под задачу: продажи и маркетинг под ключ, трекинг или обучение команды.</p></section><section id="diagnostics"><h2>Экспресс-диагностика — <span class="price"><s>$200</s> $99</span></h2><div class="card" style="margin-top:20px"><ul><li>Доступ к данным на просмотр: продажи, CRM, рекламные кабинеты, отчёты</li><li>Сессия 60 минут: что тормозит рост, где потери, что первым</li><li>Короткий план действий</li><li>$99 засчитываются, если продолжаем работу</li></ul></div><div class="cta"><a class="btn" href="https://wa.me/77014584242" rel="noopener" target="_blank">Записаться на диагностику</a></div></section><section id="studio"><p class="eyebrow">Revanite Studio</p><h2>Продажи, маркетинг и автоматизация под ключ</h2><p>Для бизнеса, которому нужны продажи, а не охваты.</p><div class="card" style="margin-top:20px"><h3>Что входит</h3><ul><li>Стратегия роста и медиаплан с расчётом окупаемости</li><li>Аудит воронки и отдела продаж: этапы, конверсии, переписки с клиентами</li><li>Оцифровка и автоматизация: CRM (amoCRM, Bitrix24), интеграции, чат-боты</li><li>Performance-маркетинг: таргет в Instagram, Facebook и TikTok, Google Ads, Яндекс Директ</li><li>Сквозная аналитика от рекламы до продажи в CRM: GA4, GTM, Яндекс Метрика, Meta Pixel и Conversions API, AppsFlyer</li><li>Дашборды в Looker Studio и отчётность план-факт</li></ul><p style="margin-top:14px"><b>Формат:</b> проектная работа или ежемесячное сопровождение с еженедельной отчётностью.</p></div></section><section id="tracking"><p class="eyebrow">Revanite Tracking</p><h2>Трекинг и стратегия</h2><p>Для стартапов и собственников, которые упёрлись в потолок роста.</p><div class="card" style="margin-top:20px"><h3>Что входит</h3><ul><li>Поиск главных ограничений роста</li><li>Проверка продуктовых, коммерческих и маркетинговых гипотез</li><li>Go-to-market, построение воронки продаж, привлечение первых клиентов</li><li>Процессы и работа с фаундером: фокус, приоритеты, делегирование</li></ul><p style="margin-top:14px"><b>Формат:</b> трекшн-сессии раз в 1–2 недели, трекшн-карта, контроль метрик между встречами.</p></div></section><section id="mentoring"><p class="eyebrow">Обучение и менторство</p><h2>Для маркетологов и команд</h2><div class="card" style="margin-top:20px"><h3>Что входит</h3><ul><li>Индивидуальная программа: digital-маркетинг, аналитика, AI-инструменты</li><li>Корпоративные воркшопы: go-to-market, лидогенерация, воронки продаж</li><li>Выступления и гостевые лекции</li></ul><p style="margin-top:14px"><b>Формат:</b> онлайн или очно в Алматы.</p></div></section><section id="process"><h2>Порядок работы</h2><ol class="steps"><li><span>Пишете в WhatsApp или Telegram: пара строк о бизнесе и задаче</span></li><li><span>Диагностика: смотрю данные и нахожу, где теряются деньги</span></li><li><span>Предложение: формат, объём и цена — Studio, Tracking или разовый проект</span></li><li><span>Работа с еженедельным отчётом по деньгам, а не по кликам</span></li></ol></section></main>
 <footer id="contact"><div class="wrap">
 <h2 class="footer-title">Маркетинг как вложение, а не расход.</h2>
 <p class="footer-sub">Алматы · Работаю с бизнесом в Казахстане, Кыргызстане и СНГ</p>
