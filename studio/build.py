@@ -1475,31 +1475,31 @@ def body_cases(lang):
 # Благодарности и выступления (по документам и афишам из папки Руслана на Google Диске)
 CERTS = {
  "ru": [("Июль 2025", "Школа трекеров IT-проектов", "Terricon Valley · Digital Department of Karaganda Region",
-         "Завершил обучение и выполнил все квалификационные требования программы. 7–27 июля 2025.",
+         "Программа пройдена, все квалификационные требования выполнены. 7–27 июля 2025.",
          "/assets/awards/terricon-trackers-2025.jpg", 1000, 707),
         ("Март 2025", "Тренинг для трекеров", "Center AT",
-         "Сертификат № 19 о прохождении тренинга для трекеров. 1–2 марта 2025, Алматы.",
+         "Сертификат № 19. 1–2 марта 2025, Алматы.",
          "/assets/awards/center-at-trackers-2025.jpg", 707, 1000)],
  "en": [("July 2025", "IT Project Trackers School", "Terricon Valley · Digital Department of Karaganda Region",
-         "Completed the program and met all of its qualification requirements. July 7–27, 2025.",
+         "Program completed, all qualification requirements met. July 7–27, 2025.",
          "/assets/awards/terricon-trackers-2025.jpg", 1000, 707),
         ("March 2025", "Training for trackers", "Center AT",
-         "Certificate No. 19 for completing the training for trackers. March 1–2, 2025, Almaty.",
+         "Certificate No. 19. March 1–2, 2025, Almaty.",
          "/assets/awards/center-at-trackers-2025.jpg", 707, 1000)],
 }
 AWARDS = {
  "ru": [("2026", "Министерство искусственного интеллекта и цифрового развития Республики Казахстан",
-         "Благодарственное письмо за вклад в организацию мероприятий «AI MONTH» в рамках Года цифровизации и искусственного интеллекта. Подписано заместителем Премьер-Министра — министром искусственного интеллекта и цифрового развития Ж. Мадиевым.",
+         "Благодарственное письмо за вклад в организацию «AI MONTH» — Года цифровизации и искусственного интеллекта. Подписал вице-премьер — министр ИИ и цифрового развития Ж. Мадиев.",
          "/assets/awards/ai-month-2026.jpg")],
  "en": [("2026", "Ministry of Artificial Intelligence and Digital Development of the Republic of Kazakhstan",
-         "Letter of gratitude for contributing to the organization of the AI MONTH events held as part of the Year of Digitalization and Artificial Intelligence. Signed by Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zh. Madiyev.",
+         "Letter of gratitude for helping organize AI MONTH, part of the Year of Digitalization and AI. Signed by Deputy Prime Minister and Minister of AI and Digital Development Zh. Madiyev.",
          "/assets/awards/ai-month-2026.jpg")],
 }
 TALKS = {
- "ru": ("Выступаю спикером и экспертом на площадках IT-хабов, университетов и бизнес-школ:",
+ "ru": ("Спикер и эксперт IT-хабов, университетов и бизнес-школ:",
         ["Almaty Hub", "Astana Hub", "Terricon Valley", "NURIS · Nazarbayev University", "AlmaU", "Qamalladin University",
          "Decentrathon", "TEW Business School"]),
- "en": ("I speak and serve as an expert at tech hubs, universities and business schools:",
+ "en": ("Speaker and expert at tech hubs, universities and business schools:",
         ["Almaty Hub", "Astana Hub", "Terricon Valley", "NURIS · Nazarbayev University", "AlmaU", "Qamalladin University",
          "Decentrathon", "TEW Business School"]),
 }

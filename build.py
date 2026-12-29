@@ -43,8 +43,8 @@ STATS = {
         ("−45%", "cost per sign-up — Globbing Kazakhstan"), ("1,600+", "leads from a single launch — Shanyraq Business Forum")],
 }
 STATS_NOTE = {
- "ru": "Трекер стартапов в 5 IT-хабах Казахстана · Преподаватель AlmaU, Qamalladin University и колледжа ICB",
- "en": "Startup tracker at 5 Kazakhstan tech hubs · Lecturer at AlmaU, Qamalladin University and ICB College",
+ "ru": "Преподаю в AlmaU, Qamalladin University и ICB · Эксперт Национальной системы квалификаций РК",
+ "en": "Lecturer at AlmaU, Qamalladin University and ICB College · Expert of Kazakhstan's National Qualifications System",
 }
 
 # Цена экспресс-диагностики: старая (зачёркнутая) и действующая
@@ -171,9 +171,9 @@ T = {
   "name": "Руслан Хасанов",
   "role": "Консультант по росту бизнеса · трекер стартапов · преподаватель · эксперт НСК",
   "about": [
-   "Я консультант по росту бизнеса из Алматы и основатель студии стратегического роста Revanite. За более чем 10 лет в маркетинге через меня прошло более 100 проектов. Карьеру строил в корпоративном секторе: был CMO фискальной платформы re:Kassa, руководил digital-маркетингом в Home Credit Bank, занимал позицию директора по продукту в Halyk Insurance, был тимлидом маркетинга сегмента малого бизнеса в Alfa Bank, участвовал в запуске онлайн-магазина Samsung Kazakhstan.",
-   "Сегодня работаю независимо. Как трекер сопровождаю стартапы в Astana Hub, Almaty Hub, Terricon Valley, NURIS и IT Park. Через Revanite веду проекты для компаний Казахстана и Кыргызстана — от стратегии и продаж до маркетинга, CRM и автоматизации процессов. Преподаю digital-маркетинг и веб-аналитику в AlmaU, руковожу направлением «Диджитал» в Qamalladin University. Также эксперт Национальной системы квалификаций Республики Казахстан (НСК).",
-   "Мой подход: сначала определить, где бизнес теряет рост и деньги, и только затем инвестировать. Стратегию, продажи, маркетинг и процессы рассматриваю как единую систему, результат которой измеряется выручкой и окупаемостью.",
+   "Консультант по росту бизнеса из Алматы, основатель студии Revanite. 10+ лет в маркетинге, через меня прошло больше 100 проектов. Корпоративная школа: CMO re:Kassa, руководитель digital-маркетинга Home Credit Bank, директор по продукту Halyk Insurance, тимлид маркетинга малого бизнеса в Alfa Bank, запуск онлайн-магазина Samsung Kazakhstan.",
+   "Сейчас — трекер стартапов в Astana Hub, Almaty Hub, Terricon Valley, NURIS и IT Park. С Revanite веду проекты в Казахстане и Кыргызстане: стратегия, продажи, маркетинг, CRM, автоматизация. Преподаю digital-маркетинг и веб-аналитику в AlmaU, руковожу направлением «Диджитал» в Qamalladin University. Эксперт Национальной системы квалификаций РК (НСК).",
+   "Принцип: сначала найти, где бизнес теряет деньги, потом вкладывать. Стратегия, продажи, маркетинг и процессы — одна система. Мерило — выручка и окупаемость.",
   ],
   "nav": {"": "Главная", "about": "Обо мне", "services": "Услуги", "cases": "Кейсы", "teaching": "Преподавание", "contact": "Контакты"},
   "home": "Главная",
@@ -193,9 +193,9 @@ T = {
   "name": "Ruslan Khasanov",
   "role": "Business growth consultant · startup tracker · lecturer · National Qualifications System expert",
   "about": [
-   "I am a business growth consultant based in Almaty and the founder of Revanite, a strategic growth studio. In more than 10 years in marketing, I have worked on over 100 projects. My background is in the corporate sector: CMO at the fiscal technology platform re:Kassa, Head of Digital Marketing at Home Credit Bank, Director of Product at Halyk Insurance, marketing team lead for the SME segment at Alfa Bank, and part of the team that launched Samsung Kazakhstan's online store.",
-   "Today I work independently. As a tracker, I support startups at Astana Hub, Almaty Hub, Terricon Valley, NURIS and IT Park. Through Revanite I run projects for companies in Kazakhstan and Kyrgyzstan — from strategy and sales to marketing, CRM and process automation. I teach digital marketing and web analytics at AlmaU and lead the Digital program at Qamalladin University. I am also an expert of the National Qualifications System of the Republic of Kazakhstan.",
-   "My approach: first identify where the business is losing growth and money, then invest. I treat strategy, sales, marketing and operations as one system, measured by revenue and payback.",
+   "Business growth consultant in Almaty and founder of the Revanite studio. 10+ years in marketing, 100+ projects. Corporate background: CMO at re:Kassa, Head of Digital Marketing at Home Credit Bank, Director of Product at Halyk Insurance, SME marketing team lead at Alfa Bank, Samsung Kazakhstan online store launch.",
+   "Today I track startups at Astana Hub, Almaty Hub, Terricon Valley, NURIS and IT Park, and run Revanite projects in Kazakhstan and Kyrgyzstan: strategy, sales, marketing, CRM, automation. I teach digital marketing and web analytics at AlmaU and lead the Digital program at Qamalladin University. Expert of Kazakhstan's National Qualifications System.",
+   "The rule: find where the business loses money first, invest second. Strategy, sales, marketing and operations are one system, measured by revenue and payback.",
   ],
   "nav": {"": "Home", "about": "About", "services": "Services", "cases": "Case studies", "teaching": "Teaching", "contact": "Contact"},
   "home": "Home",
@@ -271,13 +271,13 @@ EXPERIENCE = {
 }
 
 FORMULA = {
- "ru": [("Инсайт", "понимание клиента, рынка и реальных мотивов покупки"),
+ "ru": [("Инсайт", "клиент, рынок и настоящие мотивы покупки"),
         ("Экономика", "юнит-экономика: CAC, LTV, маржинальность, окупаемость"),
-        ("Стратегия", "выбор сегментов, каналов и ценностного предложения"),
+        ("Стратегия", "сегменты, каналы, ценностное предложение"),
         ("Гипотезы", "приоритизированный план проверок"),
-        ("Исполнение", "быстрый запуск с минимальными затратами"),
+        ("Исполнение", "быстрый запуск без лишних затрат"),
         ("Аналитика", "сквозная — от первого касания до оплаты в CRM"),
-        ("Масштаб", "инвестиции в окупаемые решения, отказ от неэффективных")],
+        ("Масштаб", "вкладываем в то, что окупается, остальное отключаем")],
  "en": [("Insight", "understanding the customer, the market and the real reasons to buy"),
         ("Economics", "unit economics: CAC, LTV, margin, payback"),
         ("Strategy", "choice of segments, channels and value proposition"),
@@ -289,16 +289,16 @@ FORMULA = {
 
 # Экспресс-диагностика: (надзаголовок на главной, заголовок на главной, текст, заголовок на странице услуг, пункты, кнопка)
 DIAG = {
- "ru": ("Первый шаг", f"Экспресс-диагностика бизнеса — {PRICE_HTML}",
-        "Анализирую ключевые данные компании — продажи, воронку, маркетинг, процессы и экономику. На 60-минутной сессии показываю главное ограничение роста, зоны потерь и приоритетные шаги. По итогам вы получаете краткий план действий. При продолжении работы стоимость диагностики засчитывается.",
-        f"Первый шаг: экспресс-диагностика бизнеса — {PRICE_HTML}",
-        ["Доступ к данным в режиме просмотра: продажи, CRM, рекламные кабинеты, отчётность",
-         "Сессия 60 минут: ключевое ограничение роста, зоны потерь, приоритеты",
-         "Краткий план действий по итогам сессии",
-         f"При продолжении работы {PRICE} засчитываются в стоимость проекта"],
+ "ru": ("Первый шаг", f"Экспресс-диагностика — {PRICE_HTML}",
+        "60 минут — и вы знаете, что тормозит рост, где утекают деньги и что делать первым. Разбираю продажи, воронку, маркетинг, процессы и экономику, после сессии — короткий план действий. Если продолжаем работу, стоимость засчитывается.",
+        f"Экспресс-диагностика — {PRICE_HTML}",
+        ["Доступ к данным на просмотр: продажи, CRM, рекламные кабинеты, отчёты",
+         "Сессия 60 минут: что тормозит рост, где потери, что первым",
+         "Короткий план действий",
+         f"{PRICE} засчитываются, если продолжаем работу"],
         "Записаться на диагностику"),
  "en": ("First step", f"Business check-up — {PRICE_HTML}",
-        "I analyze your key business data — sales, funnel, marketing, operations and unit economics. In a 60-minute session I show the main constraint on growth, where you are losing money and which steps come first. You receive a concise action plan afterwards. If we continue working together, the fee is credited.",
+        "In 60 minutes you will know what is holding growth back, where money leaks and what to fix first. I review sales, funnel, marketing, operations and unit economics, then send a short action plan. If we continue, the fee is credited.",
         f"First step: business check-up — {PRICE_HTML}",
         ["View-only access to your data: sales, CRM, ad accounts, reporting",
          "60-minute session: the key constraint on growth, areas of loss, priorities",
@@ -310,21 +310,21 @@ DIAG = {
 SERVICES = {
  "ru": [
   ("studio", "Revanite Studio", "Продажи, маркетинг и автоматизация под ключ",
-   "Для малого и среднего бизнеса, которому нужен измеримый рост продаж, а не охваты.",
+   "Для бизнеса, которому нужны продажи, а не охваты.",
    ["Стратегия роста и медиаплан с расчётом окупаемости",
-    "Аудит воронки и отдела продаж: этапы сделки, конверсии, коммуникации с клиентами",
+    "Аудит воронки и отдела продаж: этапы, конверсии, переписки с клиентами",
     "Оцифровка и автоматизация: CRM (amoCRM, Bitrix24), интеграции, чат-боты",
     "Performance-маркетинг: таргет в Instagram, Facebook и TikTok, Google Ads, Яндекс Директ",
-    "Сквозная аналитика: GA4, Google Tag Manager, Яндекс Метрика, Meta Pixel и Conversions API, AppsFlyer — от рекламы до продажи в CRM",
+    "Сквозная аналитика от рекламы до продажи в CRM: GA4, GTM, Яндекс Метрика, Meta Pixel и Conversions API, AppsFlyer",
     "Дашборды в Looker Studio и отчётность план-факт"],
    "проектная работа или ежемесячное сопровождение с еженедельной отчётностью."),
   ("tracking", "Revanite Tracking", "Трекинг и стратегия",
-   "Для стартапов и собственников бизнеса, чей рост вышел на плато.",
-   ["Диагностика ключевых ограничений роста",
+   "Для стартапов и собственников, которые упёрлись в потолок роста.",
+   ["Поиск главных ограничений роста",
     "Проверка продуктовых, коммерческих и маркетинговых гипотез",
     "Go-to-market, построение воронки продаж, привлечение первых клиентов",
-    "Операционные процессы и работа с фаундером: фокус, приоритеты, делегирование"],
-   "трекшн-сессии раз в одну-две недели, трекшн-карта, контроль метрик между сессиями."),
+    "Процессы и работа с фаундером: фокус, приоритеты, делегирование"],
+   "трекшн-сессии раз в 1–2 недели, трекшн-карта, контроль метрик между встречами."),
   ("mentoring", "Обучение и менторство", "Для маркетологов и команд", "",
    ["Индивидуальная программа: digital-маркетинг, аналитика, AI-инструменты",
     "Корпоративные воркшопы: go-to-market, лидогенерация, воронки продаж",
@@ -333,7 +333,7 @@ SERVICES = {
  ],
  "en": [
   ("studio", "Revanite Studio", "Done-for-you sales, marketing and automation",
-   "For small and mid-sized businesses that need measurable sales growth, not reach.",
+   "For businesses that need sales, not reach.",
    ["Growth strategy and media plan with payback modeling",
     "Sales funnel and sales team audit: deal stages, conversion rates, customer communication",
     "Digitization and automation: CRM (amoCRM, Bitrix24), integrations, chatbots",
@@ -342,7 +342,7 @@ SERVICES = {
     "Looker Studio dashboards and plan-vs-actual reporting"],
    "project-based or ongoing monthly engagement with weekly reporting."),
   ("tracking", "Revanite Tracking", "Tracking & strategy",
-   "For startups and business owners whose growth has plateaued.",
+   "For startups and owners whose growth has hit a ceiling.",
    ["Diagnosis of the key constraints on growth",
     "Testing product, commercial and marketing hypotheses",
     "Go-to-market, sales funnel design, first customer acquisition",
@@ -358,15 +358,15 @@ SERVICES = {
 
 PROCESS = {
  "ru": ("Порядок работы", [
-   "Заявка в WhatsApp или Telegram: кратко о бизнесе и задаче",
-   "Экспресс-диагностика: анализ данных и определение зон потерь",
-   "Предложение: формат, объём работ и стоимость — Studio, Tracking или отдельный проект",
-   "Работа с еженедельной отчётностью по финансовым показателям, а не по кликам"]),
+   "Пишете в WhatsApp или Telegram: пара строк о бизнесе и задаче",
+   "Диагностика: смотрю данные и нахожу, где теряются деньги",
+   "Предложение: формат, объём и цена — Studio, Tracking или разовый проект",
+   "Работа с еженедельным отчётом по деньгам, а не по кликам"]),
  "en": ("How we work", [
-   "Send a request on WhatsApp or Telegram with a short note about your business and the challenge",
-   "Business check-up: data analysis and identification of areas of loss",
+   "Message me on WhatsApp or Telegram: a few lines about your business and goal",
+   "Check-up: I review the data and find where money leaks",
    "Proposal: format, scope and price — Studio, Tracking or a standalone project",
-   "Delivery with weekly reporting on financial metrics, not clicks"]),
+   "Delivery with a weekly report on money, not clicks"]),
 }
 TEACH = {
  "ru": [
@@ -558,6 +558,8 @@ h3{font-size:19px;line-height:1.35;font-weight:600;margin-bottom:8px}
 p+p{margin-top:14px}
 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .lead{font-size:clamp(19px,2.3vw,23px);color:var(--muted);max-width:700px;margin-top:22px}
+.proof{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.proof li{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;font-size:14px;color:var(--text)}
 .hero{padding:104px 0 56px}
 .hero h1{font-size:clamp(46px,8.4vw,92px);line-height:1;letter-spacing:-.035em;background:linear-gradient(180deg,#fff 30%,#AEB9CF);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.06em}
 .hero-grid{display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center}
@@ -719,13 +721,12 @@ def body_home(lang):
     ru = lang == "ru"
     eyebrow = "Руслан Хасанов · Revanite · Алматы" if ru else "Ruslan Khasanov · Revanite · Almaty"
     h1 = "Системный рост бизнеса" if ru else "Business growth as a system"
-    lead = ("Анализирую бизнес целиком — стратегию, продажи, маркетинг, процессы и экономику — и выстраиваю систему роста: "
-            "от воронки продаж и рекламы до CRM, сквозной аналитики и автоматизации. Более 10 лет в маркетинге и более 100 проектов; опыт руководителя в банках, "
-            "страховании и финтехе; трекер стартапов в IT-хабах Казахстана."
+    lead = ("Нахожу, где бизнес теряет деньги, и строю систему роста: продажи, маркетинг, CRM, аналитика и автоматизация."
             if ru else
-            "I analyze the whole business — strategy, sales, marketing, operations and unit economics — and build a growth system: "
-            "from the sales funnel and advertising to CRM, end-to-end analytics and automation. 10+ years in marketing and 100+ projects; former executive in banking, insurance "
-            "and fintech; startup tracker at Kazakhstan's tech hubs.")
+            "I find where a business is losing money and build a growth system: sales, marketing, CRM, analytics and automation.")
+    proof = (["10+ лет в маркетинге", "100+ проектов", "Экс-CMO re:Kassa", "Трекер 5 IT-хабов"] if ru else
+             ["10+ years in marketing", "100+ projects", "Ex-CMO at re:Kassa", "Tracker at 5 tech hubs"])
+    proof = '<ul class="proof">' + "".join(f"<li>{x}</li>" for x in proof) + "</ul>"
     btn_diag = f"Диагностика бизнеса — {PRICE_HTML}" if ru else f"Business check-up — {PRICE_HTML}"
     btn_tg = "Написать в Telegram" if ru else "Message on Telegram"
     cta = "Обсудить проект" if ru else "Discuss a project"
@@ -763,29 +764,30 @@ def body_home(lang):
 <p class="eyebrow">{eyebrow}</p>
 <h1>{h1}</h1>
 <p class="lead">{lead}</p>
+{proof}
 <div class="cta"><a class="btn" href="{WA}" rel="noopener" target="_blank">{btn_diag}</a><a class="btn ghost" href="{TG}" rel="me noopener" target="_blank">{btn_tg}</a></div>
 </div>{portrait(lang)}</div></section>
 <section style="padding:0 0 8px"><ul class="stats">{stats}</ul><p class="note">{STATS_NOTE[lang]}</p></section>
-<section>{head("Ключевые проекты" if ru else "Key projects", path(lang,"cases"), "Все кейсы" if ru else "All case studies")}<div class="projects two">{cases}</div></section>
+<section>{head("Кейсы и результаты" if ru else "Results", path(lang,"cases"), "Все кейсы" if ru else "All case studies")}<div class="projects two">{cases}</div></section>
 <section>{head("Трекинг стартапов" if ru else "Startup tracking", path(lang,"cases") + "#tracking", "Подробнее" if ru else "Details")}<div class="projects">{track}</div></section>
 <section class="trust">{groups}</section>
 <section id="diagnostics"><p class="eyebrow">{d_eyebrow}</p><h2>{d_title}</h2><p class="answer">{d_text}</p>
 <div class="cta"><a class="btn" href="{WA}" rel="noopener" target="_blank">{d_btn}</a></div></section>
-<section>{head("Форматы работы" if ru else "Engagement formats")}<div class="cards">{services}</div></section>
+<section>{head("Как работаем" if ru else "Ways to work together")}<div class="cards">{services}</div></section>
 <section><h2>{"Обо мне" if ru else "About me"}</h2>{about}
 <p class="card-links"><a href="{path(lang,"about")}">{"Подробная биография" if ru else "Full biography"} →</a><a href="{IG}" rel="me noopener" target="_blank">Instagram</a><a href="{LI}" rel="me noopener" target="_blank">LinkedIn</a></p></section>
 <section><div class="knowledge">
-<div><h2>{"Инструменты и компетенции" if ru else "Skills and tools"}</h2><ul class="chips">{chips}</ul></div>
-<div><h2>{"Как я работаю: Revanite Growth Formula" if ru else "How I work: Revanite Growth Formula"}</h2><ol class="steps">{formula}</ol></div>
+<div><h2>{"Инструменты" if ru else "Toolkit"}</h2><ul class="chips">{chips}</ul></div>
+<div><h2>{"Метод: Revanite Growth Formula" if ru else "Method: Revanite Growth Formula"}</h2><ol class="steps">{formula}</ol></div>
 </div></section>
-<section>{head("Где я преподаю" if ru else "Where I teach", path(lang,"teaching"), "Подробнее" if ru else "Details")}<ul class="rows">{teach}</ul></section>
+<section>{head("Преподаю" if ru else "Teaching", path(lang,"teaching"), "Подробнее" if ru else "Details")}<ul class="rows">{teach}</ul></section>
 <section>{head("Карьера" if ru else "Career", path(lang,"about"), "Обо мне" if ru else "About me")}{exp}</section>
-<section id="faq">{head("Частые вопросы" if ru else "FAQ")}{faq}</section>"""
+<section id="faq">{head("Вопросы и ответы" if ru else "FAQ")}{faq}</section>"""
 
 def body_contact(lang):
     ru = lang == "ru"
-    lead = ("Напишите в Telegram или WhatsApp: коротко о бизнесе и задаче. Отвечу и предложу формат работы."
-            if ru else "Message me on Telegram or WhatsApp with a short note about your business and the challenge. I will reply with a suggested format.")
+    lead = ("Пара строк о бизнесе и задаче в Telegram или WhatsApp — отвечу и предложу формат."
+            if ru else "A few lines about your business and goal on Telegram or WhatsApp — I will reply with a format that fits.")
     note = ("Алматы, Казахстан. Работаю с клиентами в Казахстане, СНГ и онлайн."
             if ru else "Almaty, Kazakhstan. Working with clients across Kazakhstan, the CIS and online.")
     return f"""
@@ -798,31 +800,31 @@ def crumbs(lang, slug):
 # Благодарности и выступления (по документам и афишам из папки Руслана на Google Диске)
 CERTS = {
  "ru": [("Июль 2025", "Школа трекеров IT-проектов", "Terricon Valley · Digital Department of Karaganda Region",
-         "Завершил обучение и выполнил все квалификационные требования программы. 7–27 июля 2025.",
+         "Программа пройдена, все квалификационные требования выполнены. 7–27 июля 2025.",
          "/assets/awards/terricon-trackers-2025.jpg", 1000, 707),
         ("Март 2025", "Тренинг для трекеров", "Center AT",
-         "Сертификат № 19 о прохождении тренинга для трекеров. 1–2 марта 2025, Алматы.",
+         "Сертификат № 19. 1–2 марта 2025, Алматы.",
          "/assets/awards/center-at-trackers-2025.jpg", 707, 1000)],
  "en": [("July 2025", "IT Project Trackers School", "Terricon Valley · Digital Department of Karaganda Region",
-         "Completed the program and met all of its qualification requirements. July 7–27, 2025.",
+         "Program completed, all qualification requirements met. July 7–27, 2025.",
          "/assets/awards/terricon-trackers-2025.jpg", 1000, 707),
         ("March 2025", "Training for trackers", "Center AT",
-         "Certificate No. 19 for completing the training for trackers. March 1–2, 2025, Almaty.",
+         "Certificate No. 19. March 1–2, 2025, Almaty.",
          "/assets/awards/center-at-trackers-2025.jpg", 707, 1000)],
 }
 AWARDS = {
  "ru": [("2026", "Министерство искусственного интеллекта и цифрового развития Республики Казахстан",
-         "Благодарственное письмо за вклад в организацию мероприятий «AI MONTH» в рамках Года цифровизации и искусственного интеллекта. Подписано заместителем Премьер-Министра — министром искусственного интеллекта и цифрового развития Ж. Мадиевым.",
+         "Благодарственное письмо за вклад в организацию «AI MONTH» — Года цифровизации и искусственного интеллекта. Подписал вице-премьер — министр ИИ и цифрового развития Ж. Мадиев.",
          "/assets/awards/ai-month-2026.jpg")],
  "en": [("2026", "Ministry of Artificial Intelligence and Digital Development of the Republic of Kazakhstan",
-         "Letter of gratitude for contributing to the organization of the AI MONTH events held as part of the Year of Digitalization and Artificial Intelligence. Signed by Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zh. Madiyev.",
+         "Letter of gratitude for helping organize AI MONTH, part of the Year of Digitalization and AI. Signed by Deputy Prime Minister and Minister of AI and Digital Development Zh. Madiyev.",
          "/assets/awards/ai-month-2026.jpg")],
 }
 TALKS = {
- "ru": ("Выступаю спикером и экспертом на площадках IT-хабов, университетов и бизнес-школ:",
+ "ru": ("Спикер и эксперт IT-хабов, университетов и бизнес-школ:",
         ["Almaty Hub", "Astana Hub", "Terricon Valley", "NURIS · Nazarbayev University", "AlmaU", "Qamalladin University",
          "Decentrathon", "TEW Business School"]),
- "en": ("I speak and serve as an expert at tech hubs, universities and business schools:",
+ "en": ("Speaker and expert at tech hubs, universities and business schools:",
         ["Almaty Hub", "Astana Hub", "Terricon Valley", "NURIS · Nazarbayev University", "AlmaU", "Qamalladin University",
          "Decentrathon", "TEW Business School"]),
 }
@@ -867,8 +869,8 @@ def body_services(lang):
     ru = lang == "ru"
     _, _, _, d_title, d_items, d_btn = DIAG[lang]
     p_title, p_steps = PROCESS[lang]
-    lead = ("Работа начинается с экспресс-диагностики бизнеса. Далее — один из форматов: продажи, маркетинг и автоматизация под ключ, трекинг или обучение команды."
-            if ru else "Every engagement starts with a business check-up, followed by one of three formats: done-for-you sales, marketing and automation, tracking, or team training.")
+    lead = ("Начинаем с диагностики. Дальше — формат под задачу: продажи и маркетинг под ключ, трекинг или обучение команды."
+            if ru else "We start with a check-up. Then the format that fits: done-for-you sales and marketing, tracking or team training.")
     out = [f'<section class="page">{crumbs(lang,"services")}<h1>{H1[lang]["services"]}</h1><p class="lead">{lead}</p></section>',
            f'<section id="diagnostics"><h2>{d_title}</h2><div class="card" style="margin-top:20px"><ul>{"".join(f"<li>{i}</li>" for i in d_items)}</ul></div>'
            f'<div class="cta"><a class="btn" href="{WA}" rel="noopener" target="_blank">{d_btn}</a></div></section>']
@@ -882,11 +884,11 @@ def body_services(lang):
 
 def body_cases(lang):
     ru = lang == "ru"
-    intro = ("Проекты для бизнеса и трекинг стартапов. По каждому кейсу — каналы и инструменты, задача, решение и результат."
-             if ru else "Client projects and startup tracking. Each case covers the channels and tools, the challenge, the solution and the result.")
+    intro = ("Проекты для бизнеса и трекинг стартапов: задача, решение, результат."
+             if ru else "Client projects and startup tracking: challenge, solution, result.")
     ch_h, task_h, done_h, res_h = ("Каналы и инструменты", "Задача", "Решение", "Результат") if ru else ("Channels and tools", "Challenge", "Solution", "Result")
     out = [f'<section class="page">{crumbs(lang,"cases")}<h1>{H1[lang]["cases"]}</h1><p class="lead">{intro}</p></section>',
-           f'<section><h2>{"Ключевые проекты" if ru else "Key projects"}</h2>']
+           f'<section><h2>{"Кейсы и результаты" if ru else "Results"}</h2>']
     for n, (title, channels, task, done, result) in enumerate(CASES[lang], 1):
         li = "".join(f"<li>{d}</li>" for d in done)
         out.append(f'<article class="case" id="case-{n}"><h2>{title}</h2>'
